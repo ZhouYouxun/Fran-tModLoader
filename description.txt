@@ -1,0 +1,54 @@
+与弗兰和智慧魔剑“师父”一起，在泰拉瑞亚踏上新的冒险！
+本模组以《转生成为魔剑》为主题，将师徒搭档的剑术、魔法与成长融入泰拉瑞亚的战斗流程。
+
+【前置依赖】必须启用 Luminance。
+
+【开始冒险】角色首次进入世界时自动获得一把师父；也可向商人购买。
+将师父放在背包中即可启用人物能力。默认自动显示弗兰外观，可在客户端设置中关闭；
+另有头部、上衣、下装三件弗兰时装，可使用丝绸在织布机制作并单独穿戴。
+
+【念动飞剑】
+按住左键，朝光标方向交替挥出轻斩和重斩。靠近敌人时连斩伤害提升 25%。
+按住右键，师父连续弹射，加速贯穿后折返回切。飞行中按左键可召回并接冲击斩。
+击败骷髅王、血肉墙和石巨人后，师父依次获得风、火炎、雷属性。
+骷髅王后，飞剑往返时牵引小怪。血肉墙后，左键每两刀放出一道光波。右键落点爆炸，从爆心升起 3 颗陨石，蓄力后依次轰击附近敌人。
+击败血肉墙还可使用蓄力激光。雷属性重击光波首次命中时引来落雷。
+在物品栏中右键师父打开星图，按住 Shift 查看被动。击败克苏鲁之眼后解锁冲刺。
+手持师父时按 Caps Lock 解放潜在能力，持续 10 秒，冷却 90 秒。按键可在控制设置中修改。
+
+【随冒险成长】师父的攻击力、大小、念动距离与冲刺能力随世界进度提升。
+可选兼容 Calamity Mod：月亮领主后，师父攻击力与冲刺伤害继续随灾厄 Boss 进度成长。
+灾厄并非前置依赖。
+
+模组包含专用人物贴图、大剑素材、技能图标、战斗特效及可选自定义主菜单。
+技能会根据泰拉瑞亚的战斗体验进行改编，并非对原作能力的逐项复刻。
+感谢你愿意陪弗兰与师父开启这段旅程，冒险愉快！
+
+Begin a new Terraria adventure with Fran and the intelligent sword ShiFu!
+Inspired by Reincarnated as a Sword, this mod brings the pair's swordplay, magic, and growth to Terraria.
+
+REQUIRED DEPENDENCY: Luminance must be enabled.
+
+GETTING STARTED: Each character receives ShiFu upon first entering a world. The Merchant also sells it.
+Carry ShiFu in your inventory to activate the character abilities. Fran's appearance is applied automatically
+by default and can be disabled in client settings. Three separate vanity pieces can also be crafted
+from Silk at a Loom and worn independently.
+
+TELEKINETIC BLADE
+Hold left click to alternate light and heavy slashes toward the cursor. Close slashes deal 25% more damage.
+Hold right click to pierce and return. Left click in flight to recall into a heavy sweep.
+Unlock wind, flame and thunder after Skeletron, the Wall of Flesh and Golem.
+After Skeletron, throws and recalls pull in small enemies.
+The Wall grants Charged Laser and a wave every second slash. Throws explode on arrival and send up 3 meteors that dive onto nearby enemies in succession.
+Thunder waves call lightning on their first hit. Right-click ShiFu in your inventory to see the Star Map.
+Hold Shift to inspect passives. The Eye of Cthulhu unlocks dashing. In Hardmode, hold ShiFu and press Caps Lock
+to power up for 10 seconds on a 90-second cooldown. Both keys can be rebound.
+
+PROGRESSION
+Blade strength, scale, reach and mobility grow with world progression.
+Optional Calamity Mod support extends sword damage and dash damage
+growth through Calamity's post-Moon Lord bosses. Calamity is not required.
+
+Includes dedicated character sprites, sword artwork, skill icons, combat effects, and an optional custom menu.
+Abilities are adapted for Terraria's gameplay rather than reproduced exactly from the original story.
+Thank you for joining Fran and ShiFu. Enjoy the adventure!

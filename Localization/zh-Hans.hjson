@@ -1,0 +1,1414 @@
+Mods: {
+	Fran: {
+		Companion: {
+			Title: Fran · 幻影伙伴战术
+			Automatic: 自动适应战场
+			Manual: 手动指定
+			Current: 当前执行：{0}
+			Hint: 指令将在连段结束后生效 · 右键或 Esc 关闭
+			Hover: Fran【{0} · {1}】右键设置战术
+			Dismiss: 取消召唤
+			Locked: 【尚未解锁】
+			ManualOnly: 【仅手动】
+		}
+
+		Items: {
+			FranVanityHead: {
+				DisplayName: 弗兰的猫耳发饰
+				Tooltip: 弗兰时装 · 头部
+			}
+
+			FranVanityBody: {
+				DisplayName: 弗兰的上衣
+				Tooltip: 弗兰时装 · 上衣
+			}
+
+			FranVanityLegs: {
+				DisplayName: 弗兰的下装
+				Tooltip: 弗兰时装 · 下装
+			}
+
+			Foreword: {
+				DisplayName: 前情提要
+				Tooltip:
+					'''
+					你好，欢迎游玩《Fran》！
+					这是一个以《转生成为魔剑》中的弗兰与师父为主题的模组，
+					由我一个人制作并维护。
+					希望能让这对搭档，在泰拉瑞亚里也拥有一段属于他们的冒险。
+
+					关于原作中的技能，我也想提前和你聊几句：
+					动画和游戏有着不同的表达方式。
+					有些能力在故事里很精彩，直接搬进泰拉瑞亚，
+					却未必适合这里的战斗、探索与成长节奏。
+					因此，我会尽量保留角色的特色，同时根据游戏体验，
+					对部分技能进行调整、取舍或重新设计。
+					原作里的能力不一定都会加入，
+					加入的能力也不一定与原作完全相同。
+
+					这个模组倾注了我作为个人作者所能投入的全部心力，
+					希望你能喜欢。
+					谢谢你愿意来玩，也希望弗兰与师父能为你的旅途增添一些乐趣。
+					那么，冒险愉快！
+					'''
+			}
+
+			ShiFu: {
+				DisplayName: 师父
+				Tooltip:
+					'''
+					按住左键，朝光标方向交替挥出轻斩和重斩
+					按住右键连续弹射，落点伤害等同近身普攻，往返沿途造成少量伤害
+					弹射途中按左键召回，接续冲击斩。近身连斩额外造成 25% 伤害
+					'''
+				Element0: 击败骷髅王后解锁属性剑
+				Element1: 风属性剑 · 飞剑往返时牵引小怪
+				Element2: 火炎属性剑 · 剑刃灼烧敌人
+				Element3: 雷属性剑 · 光波首击引来小雷霆，剑身命中迸发强烈雷光
+				UltimateLocked: 进入困难模式后解锁潜在能力解放
+				UltimateTooltip: 手持师父按 {0} 解放潜在能力，强化攻速、伤害、剑身与机动性，持续 10 秒，冷却 90 秒
+				UnboundKey: 未绑定
+				SkillTaker: 技能夺取者：击败 Boss 即可在星图上夺取它的技能。按 {0} 或在物品栏中右键师父打开星图
+				DashDoubleTap: 双击 ← 或 →
+				ActiveDash: 冲刺 [{0}]：撞上敌人造成一次高额伤害并弹开
+				ActiveDashPierce: 贯穿冲刺 [{0}]：高速冲撞，免疫碰撞伤害并穿过敌人
+				ActiveLaser: 蓄力激光 [{0}]：握剑蓄力，左键放出 8 格粗的贯穿剑光（40 秒冷却）
+				DashUpgradeHint: "　└ 击败双子魔眼后强化为贯穿冲刺"
+				ActiveBlink: 短距离转移 [{0}]：朝光标瞬移并落地斩击（6 秒冷却）
+				ActivePotential: 潜在能力解放 [{0}]：10 秒内强化攻速、伤害、剑身与机动（90 秒冷却）
+				AwakeningHint: "　└ 击败石巨人后觉醒为 觉醒·黑雷"
+				ActiveAwakening: 觉醒·黑雷 [{0}]：10 秒，伤害 ×1.4，每次挥刀引黑雷自天而降
+				ActivePrincess: 黑雷姬 [{0}]：14 秒，伤害 ×1.5，天雷、追击与咆哮全面强化
+				LockedSkill: 需击败{0}才能解锁此技能（{1}）
+				PotentialName: 潜在能力解放
+				ShiftHint: 按住 Shift 以显示更多被动
+				GoldenEvolutionRoad: 我们将再一次踏上进化的道路，一条没有尽头的道路
+			}
+
+			StrategyGuideBook: {
+				DisplayName: 攻略书
+				Tooltip:
+					'''
+					左键打开师父战术搭配攻略
+					可分别查看拥有2、3、4格战术槽时的推荐配置
+					界面中右键或点击右上角关闭
+					'''
+			}
+
+			ShiFuExcavationTool: {
+				DisplayName: 师父·开拓形态
+				Tooltip:
+					'''
+					师父将自身塑造成适合开拓的工具形态
+					左键作为镐使用；右键作为锤斧使用
+					支持自动连续使用与原版智能光标
+					性能随世界流程成长，但不会释放师父的战斗技能
+					首次获得师父时自动获得
+					'''
+			}
+
+			VanillaBossProgressAdjuster: {
+				DisplayName: 原版Boss进度调整器
+				Tooltip:
+					'''
+					开发工具：使用后打开仅包含原版Boss的进度面板
+					点击头像可设置或清除当前世界的击败标记；
+					底部按钮可批量调整阶段
+					多人模式的修改请求由服务器校验并执行
+					本工具只修改流程标记，
+					不会逆转世界已经发生的永久地形转化
+					'''
+			}
+
+			ShiFuArrivalDebugger: {
+				DisplayName: 师父降临调试器
+				Tooltip:
+					'''
+					作弊调试工具，无法合成
+					左键在鼠标附近重播完整降临演出
+					无视等待、地表和一次性机会条件
+					不消耗角色的正式降临机会
+					可反复使用，会生成可拾取的师父
+					'''
+			}
+		}
+
+		Rarities.ShiFuPrismaticRarity.DisplayName: 师徒棱彩
+
+		ToolProgression: {
+			Current:
+				'''
+				当前阶段：{0}
+				镐力 {1} · 斧力 {2}% · 锤力 {3}
+				距离 +{4} · 使用时间 {5}
+				'''
+			Next: 下一次成长：{0}
+			FinalStage: 已达到最终开拓形态
+
+			Stages: {
+				Stage0: 初始形态
+				Stage1: 邪恶矿脉适应
+				Stage2: 地牢开拓
+				Stage3: 困难模式重构
+				Stage4: 机械解析
+				Stage5: 丛林共鸣
+				Stage6: 神庙破拆
+				Stage7: 月面终型
+			}
+
+			Unlocks: {
+				Stage1: 击败世界吞噬怪或克苏鲁之脑
+				Stage2: 击败骷髅王
+				Stage3: 击败血肉墙并进入困难模式
+				Stage4: 击败全部三个机械Boss
+				Stage5: 击败世纪之花
+				Stage6: 击败石巨人
+				Stage7: 击败月亮领主
+			}
+		}
+
+		Buffs: {
+			FranParalyticVenomBuff: {
+				DisplayName: 麻痹毒
+				Description: 移动迟缓
+			}
+
+			FranRapidRegenBuff: {
+				DisplayName: 急速再生
+				Description: 生命快速恢复
+			}
+
+			FranAfterglowDebuff: {
+				DisplayName: 黑雷余韵
+				Description: 觉醒的反噬：移动速度 -15%，潜在能力暂时无法充能
+			}
+
+			BlackCatWarriorBuff: {
+				DisplayName: 黑猫族的战士本能
+				Description: 免疫摔落、获得夜视，近战伤害与攻击速度各提高10%
+			}
+		}
+
+		Keybinds: {
+			StarMap.DisplayName: 技能夺取者星图
+			StarBlink.DisplayName: 短距离转移
+			StarLaser.DisplayName: 蓄力激光
+			FlightPotential.DisplayName: 潜在能力解放
+			FranDash.DisplayName: 弗兰冲刺
+			MagicStoneCorridor.DisplayName: 师父的魔石回廊
+		}
+
+		UI: {
+			AwakeningActive: 觉醒·黑雷 · {0} 秒
+			PrincessActive: 黑雷姬 · {0} 秒
+			AwakeningReady: 觉醒·黑雷 · 就绪
+			Afterglow: 余韵 · {0} 秒
+			UltimateCharge: 潜在能力 {0}%
+			PotentialActive: 解放中 · {0} 秒
+			UltimateReady: 潜在能力解放 · 就绪
+			PureSwordsmanship: 纯剑术核心
+			PureSwordsmanshipDescription:
+				'''
+				下方槽位全部卸下后即为纯剑术；
+				四段师父剑术始终保留，
+				战术只会叠加到剑术之上
+				'''
+			PureSwordsmanshipLine1: 卸下全部战术后启用纯剑术
+			PureSwordsmanshipLine2: 四段师父剑术始终保留
+			TacticSlots: 战术槽位：{0}/{1}
+			TacticControls: 再按一下“{0}”或打开背包以关闭此界面
+			SingleTacticMode: 单选战术：左右键分别装备，按旧版全选强度结算
+			SingleTacticControls: 左／右键点战术以装备；点击下方槽位以卸下
+			SingleTacticSummary: 左键：{0} ｜ 右键：{1}
+			TacticLeftButton: 左键
+			TacticRightButton: 右键
+			NoTactic: 未装备
+			TacticEquipped: 已装配：{0} ×{1}
+			TacticUnequipped: 已卸下：{0}（剩余×{1}）
+		}
+
+		StarMap: {
+			Title: 群星剑痕
+			Subtitle: 被这把剑斩落的强敌，都在夜空里留下了名字
+			UpgradeTitle: 强化 · {0} → {1}
+			Hidden: ？？？
+			Close: 关闭
+			Overview: 每位 Boss 对应一个真实的星座 · 点击星座放大查看它的样子与解锁状态
+			CloseHint: 按 {0}、Esc、右键或点击星图外关闭
+			Locked: 尚未点亮 · 来源：{0}
+			LockedHint: 击败这位 Boss 后，星座会被点亮，技能随之夺取。
+			Source: 来源：{0}
+			UpgradeActive: 已强化 · {0}：{1}
+			UpgradeNext: 强化：击败 {0} → {1}
+			NewStar: 技能夺取者 · 新的星点亮了：{0}（按 {1} 打开星图）
+			Tooltip: 按 {0} 或在物品栏右键打开技能夺取者星图
+			DashLocked: 冲刺：击败克苏鲁之眼后解锁
+			Back: ‹ 返回星图
+			ClickToView: 点击放大查看这个星座
+			Grants: 赋予：{0}
+			StatusUnlocked: ✦ 已解锁
+			StatusUpgraded: ✦ 已强化
+			StatusLocked: 需击败{0}才能解锁
+			ConstellationOf: "{0}的星座"
+
+			Constellations: {
+				KingSlime: {
+					Name: 北冕座
+					Reason: 北天的冠冕——史莱姆之王头顶的王冠。
+				}
+
+				EyeOfCthulhu: {
+					Name: 英仙座
+					Reason: 英仙手提美杜莎之首，大陵五自古被称为“恶魔之眼”。
+				}
+
+				WorldEvil: {
+					Name: 天蝎座
+					Reason: 一节节弯曲的蝎尾像吞噬的蠕虫，心宿二是一颗猩红之心。
+				}
+
+				QueenBee: {
+					Name: 苍蝇座
+					Reason: 这个星座最初的名字是 Apis——蜜蜂。
+				}
+
+				Skeletron: {
+					Name: 牧夫座
+					Reason: 守望者牧夫，就像守护地牢入口的骷髅王。
+				}
+
+				Deerclops: {
+					Name: 大熊座
+					Reason: 北方冰原上的巨兽。
+				}
+
+				WallOfFlesh: {
+					Name: 长蛇座
+					Reason: 全天最大的星座，多头怪物像一堵墙横贯天空。
+				}
+
+				QueenSlime: {
+					Name: 仙后座
+					Reason: 端坐王座的女王。
+				}
+
+				Twins: {
+					Name: 双子座
+					Reason: 一对孪生兄弟，正如那对机械魔眼。
+				}
+
+				Destroyer: {
+					Name: 天龙座
+					Reason: 一节一节蜿蜒绕极的长龙。
+				}
+
+				SkeletronPrime: {
+					Name: 仙王座
+					Reason: 国王——骷髅王之上的“至尊”。
+				}
+
+				Plantera: {
+					Name: 室女座
+					Reason: 丰收与草木的女神，角宿一是她手中的麦穗。
+				}
+
+				Golem: {
+					Name: 狮子座
+					Reason: 太阳的居所——丛林蜥蜴人的太阳神殿，以及守门的石狮。
+				}
+
+				DukeFishron: {
+					Name: 鲸鱼座
+					Reason: 吞没船只的海怪。
+				}
+
+				EmpressOfLight: {
+					Name: 天鹅座
+					Reason: 在银河中展开的光之羽翼。
+				}
+
+				LunaticCultist: {
+					Name: 天坛座
+					Reason: 邪教徒献祭的祭坛。
+				}
+
+				MoonLord: {
+					Name: 猎户座
+					Reason: 大步跨过夜空的巨人。
+				}
+			}
+
+			Kind: {
+				Passive: 被动
+				Active: 主动
+				Movement: 移动
+				Ultimate: 大招
+			}
+
+			Bosses: {
+				None: —
+				KingSlime: 史莱姆王
+				EyeOfCthulhu: 克苏鲁之眼
+				WorldEvil: 世界吞噬怪 / 克苏鲁之脑
+				QueenBee: 蜂王
+				Skeletron: 骷髅王
+				Deerclops: 独眼巨鹿
+				WallOfFlesh: 血肉墙
+				QueenSlime: 史莱姆皇后
+				Twins: 双子魔眼
+				Destroyer: 毁灭者
+				SkeletronPrime: 机械骷髅王
+				AllMechs: 全部机械 Boss
+				Plantera: 世纪之花
+				Golem: 石巨人
+				DukeFishron: 猪龙鱼公爵
+				EmpressOfLight: 光之女皇
+				LunaticCultist: 拜月教邪教徒
+				MoonLord: 月亮领主
+			}
+
+			Stars: {
+				BarrierI: {
+					DisplayName: 障壁 I
+					Description: 自动展开一层较弱的魔力障壁：最多抵挡 2 次攻击，每次伤害减半；击碎后 40 秒重新凝聚。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 障壁 I：自动展开一层魔力障壁，最多抵挡 2 次攻击并使伤害减半，击碎后 40 秒重新凝聚
+					ShortUpgraded: 障壁 I：自动展开一层魔力障壁，最多抵挡 2 次攻击并使伤害减半，击碎后 40 秒重新凝聚
+					Quote: “先挡住，再想办法。”
+				}
+
+				Dash: {
+					DisplayName: 冲刺
+					Description: 解锁弗兰冲刺：撞上敌人造成一次高额伤害并把自己弹开。未绑定冲刺键时双击 ←/→ 冲刺，绑定后单击该键。
+					UpgradeName: 贯穿冲刺
+					UpgradeDescription: 冲刺动能 ×1.3，整段冲刺免疫碰撞伤害，对敌人造成碰撞伤害并直接穿过
+					Short: 冲刺
+					ShortUpgraded: 贯穿冲刺
+					Quote: “这双腿，是为了追上敌人而锻炼的。”
+				}
+
+				Venom: {
+					DisplayName: 状态异常耐性
+					Description: 毒魔术的余韵化为耐性：免疫十字章护盾的全部减益，以及毒液、石化、冰冻、蛛网、失明、扭曲、窒息、带电、灵液、诅咒狱火、狂犬、枯萎等折磨类状态。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 状态异常耐性：免疫十字章护盾的全部减益，以及毒液、石化、诅咒狱火、枯萎等多种折磨类状态
+					ShortUpgraded: 状态异常耐性：免疫十字章护盾的全部减益，以及毒液、石化、诅咒狱火、枯萎等多种折磨类状态
+					Quote: “毒？我已经吃够了。”
+				}
+
+				Regen: {
+					DisplayName: 高速自我修复 I
+					Description: 治疗量 ×1.2，药水病时间 ×0.75（最短 30 秒），喝药后获得短暂急速再生。
+					UpgradeName: 高速自我修复 II
+					UpgradeDescription: 额外生命再生 +2.5/秒、急速再生更强，并融合生命吸收：造成伤害的 3% 转为生命（每次 1–4 点，0.5 秒冷却）
+					Short: 高速自我修复 I：治疗量 ×1.2，药水病时间 ×0.75（最短 30 秒），喝药后获得短暂急速再生
+					ShortUpgraded: 高速自我修复 II：生命再生 +2.5/秒并强化急速再生，造成伤害的 3% 转为生命（每次 1–4 点，0.5 秒冷却）
+					Quote: “伤口会合上的，所以继续前进。”
+				}
+
+				Telekinesis: {
+					DisplayName: 念动
+					Description: 师父飞出和回收时，将附近的小怪牵引到剑身旁。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 念动：飞剑往返时将附近的小怪拉向剑身
+					ShortUpgraded: 念动：飞剑往返时将附近的小怪拉向剑身
+					Quote: “师父，帮我把它们拉过来。”
+				}
+
+				Appraisal: {
+					DisplayName: 鉴定
+					Description: 持续鉴定最近的一个敌人（范围内优先 Boss），永不中断：被标记的敌人受到所有来源的伤害 ×1.1。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 鉴定：持续鉴定最近的一个敌人（范围内优先 Boss），被标记的敌人受到所有来源的伤害 ×1.1
+					ShortUpgraded: 鉴定：持续鉴定最近的一个敌人（范围内优先 Boss），被标记的敌人受到所有来源的伤害 ×1.1
+					Quote: “看穿了。”
+				}
+
+				Flight: {
+					DisplayName: 无限飞行
+					Description: 光之女皇的馈赠，只强化你自己携带的飞行道具：未装备翅膀时，火箭靴系列可以一直飞行、燃料不再耗尽；气球、瓶子等多段跳用完后会立即刷新，无需落地。一件这类道具都没带时没有任何效果。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 无限飞行：未装备翅膀时，火箭靴类可持续飞行，气球等多段跳用完后自动刷新，无需落地
+					ShortUpgraded: 无限飞行：未装备翅膀时，火箭靴类可持续飞行，气球等多段跳用完后自动刷新，无需落地
+					Quote: “天空也是战场。”
+				}
+
+				Thunder: {
+					DisplayName: 雷鸣魔术
+					Description: 重击命中时召来落雷，并放出在敌人之间跳跃的连锁闪电（同一目标 0.5 秒冷却）。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 雷鸣魔术：重击命中时召来落雷，并放出在敌人之间跳跃的连锁闪电（同一目标 0.5 秒冷却）
+					ShortUpgraded: 雷鸣魔术：重击命中时召来落雷，并放出在敌人之间跳跃的连锁闪电（同一目标 0.5 秒冷却）
+					Quote: “雷，回应我。”
+				}
+
+				FullBarrier: {
+					DisplayName: 完全障壁
+					Description: 障壁强化为完全障壁：最多抵挡 5 次攻击，每次伤害减半；击碎后 25 秒重新凝聚。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 完全障壁：障壁强化为可抵挡 5 次攻击、每次伤害减半的完全障壁，击碎后 25 秒重新凝聚
+					ShortUpgraded: 完全障壁：障壁强化为可抵挡 5 次攻击、每次伤害减半的完全障壁，击碎后 25 秒重新凝聚
+					Quote: “这一次，谁也伤不到我身后的人。”
+				}
+
+				FormChange: {
+					DisplayName: 形态变化
+					Description: 重斩的刀光延伸 45%，伤害倍率增加 0.4，命中时震屏更强。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 形态变化：重斩的刀光范围扩大 45%，伤害倍率增加 0.4，命中时震屏更强
+					ShortUpgraded: 形态变化：重斩的刀光范围扩大 45%，伤害倍率增加 0.4，命中时震屏更强
+					Quote: “师父，变大！”
+				}
+
+				LifeDrain: {
+					DisplayName: 生命吸收
+					Description: 已并入高速自我修复 II。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 生命吸收（已并入高速自我修复 II）
+					ShortUpgraded: 生命吸收（已并入高速自我修复 II）
+					Quote: “借一点就好。”
+				}
+
+				MultipleBody: {
+					DisplayName: 分体创造
+					Description: 重斩·终段时召出 1 把分身剑追加斩击（左右交替，10 秒冷却）。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 分体创造：重斩·终段时额外召唤 1 把分身剑一同出击，每 10 秒最多触发一次
+					ShortUpgraded: 分体创造：重斩·终段时额外召唤 1 把分身剑一同出击，每 10 秒最多触发一次
+					Quote: “一把不够，那就两把。”
+				}
+
+				Awakening: {
+					DisplayName: 觉醒·黑雷
+					Description: 潜在能力解放化为觉醒·黑雷：10 秒，伤害 ×1.4，每次挥刀从空中劈下黑雷，黑雷追击；每秒消耗生命，击杀延长时间，结束时放出黑雷咆哮，随后 3 秒余韵。
+					UpgradeName: 黑雷姬
+					UpgradeDescription: 14 秒，伤害 ×1.5，刀身更大，天雷、追击与咆哮更强，生命消耗更低
+					Short: 觉醒·黑雷
+					ShortUpgraded: 黑雷姬
+					Quote: “黑猫族的诅咒……我会把它变成力量。”
+				}
+
+				Hardening: {
+					DisplayName: 硬化
+					Description: 觉醒期间免疫击退，伤害减免 +10%。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 硬化：觉醒·黑雷期间完全免疫击退，并额外获得 10% 伤害减免，稳稳站在敌阵之中
+					ShortUpgraded: 硬化：觉醒·黑雷期间完全免疫击退，并额外获得 10% 伤害减免，稳稳站在敌阵之中
+					Quote: “不会倒下。”
+				}
+
+				Blink: {
+					DisplayName: 短距离转移
+					Description: 按 {0} 朝鼠标方向瞬移最多 420 像素，落地斩击周围敌人（6 秒冷却）。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 短距离转移
+					ShortUpgraded: 短距离转移
+					Quote: “在这边。”
+				}
+
+				DivineWrath: {
+					DisplayName: 神威
+					Description: 重击命中时降下神威黑雷：预兆后落雷并伴随余震（12 秒冷却）。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 神威：重击时从天而降一道神威黑雷劈向敌人，每 12 秒最多触发一次
+					ShortUpgraded: 神威：重击时从天而降一道神威黑雷劈向敌人，每 12 秒最多触发一次
+					Quote: “降下吧，神罚。”
+				}
+
+				HeavenEye: {
+					DisplayName: 天眼
+					Description: 师父暴击率 +3%；觉醒期间 +15%。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 天眼：看穿敌人的破绽，暴击率 +3%，觉醒·黑雷期间提升至 +15%
+					ShortUpgraded: 天眼：看穿敌人的破绽，暴击率 +3%，觉醒·黑雷期间提升至 +15%
+					Quote: “全都看得见。”
+				}
+
+				KineticBurst: {
+					DisplayName: 念动弹射·强化
+					Description: 左键每两刀放出一道光波。右键飞剑抵达目标点时引爆念动力，从爆心升起 3 颗陨石，蓄力后依次轰击附近敌人。
+					Short: 念动弹射·强化：左键每两刀放出光波，右键落点爆炸，召来 3 颗陨石追击敌人
+				}
+
+				Laser: {
+					DisplayName: 蓄力激光
+					Description: 持有师父时按蓄力激光键，把师父握在手中震颤吸能（1 秒蓄满），之后按左键放出约 8 格粗、一直贯穿到屏幕之外的剑光，持续 1 秒、不受物块阻挡。冷却 40 秒；蓄满后 5 秒内未发射会自动收招，只冷却 5 秒。与大招是两个独立按键。
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: 蓄力激光：握剑蓄力 1 秒，左键放出 8 格粗的贯穿剑光（40 秒冷却）
+					ShortUpgraded: 蓄力激光：握剑蓄力 1 秒，左键放出 8 格粗的贯穿剑光（40 秒冷却）
+					Quote: “师父，借我一点力量——全部。”
+				}
+			}
+		}
+
+		StrategyGuide: {
+			Title: 师父战术搭配攻略
+			Subtitle: 全选追求质变，混搭追求多套首层机制同时运转
+			SingleModeStatus: 当前为左右键独立配招 · 正在预览旧版 {0} 槽组合
+			SingleModeSummary: 默认模式下，轮盘内左键和右键各选一个战术，分别获得旧版四槽全选效果。要使用本页组合，请开启「允许技能相互组合」。
+			CurrentStatus: 当前已开放{0}格｜正在查看{1}格配置
+			CloseHint: 点击上方分页查看其他阶段｜界面中右键或点击 × 关闭
+			FullLoadoutTitle: 全选价值速查
+			FullLoadoutSummary: 强质变：念动弹射、技能夺取者、魔力屏障、蝶变共鸣、雷链、压缩居合、雷神之锤｜多重分体的全选奖励较温和，更适合参加混搭
+
+			Tabs: {
+				Slots2: 2格配置
+				Slots3: 3格配置
+				Slots4: 4格配置
+				Current: "{0} · 当前阶段"
+			}
+
+			Page2: {
+				Structure: 2格只有两种结构：2格全选获得完整质变，或1+1同时启动两套首层机制。此时取得全选的成本最低。
+
+				Entry1: {
+					Title: 念动×2｜安逸追踪
+					Body: 凝念核数量增加，形成持续追踪阵列。操作压力最低，适合稳定、安全的远距离输出。
+				}
+
+				Entry2: {
+					Title: 夺取×2｜近战高回报
+					Body: 必须由剑体命中启动夺取灵弹；持续贴身攻击后易伤最高达到1.7倍。
+				}
+
+				Entry3: {
+					Title: 屏障×2｜极限容错
+					Body: 获得15%减伤与15防御，再取得接触伤害减半和生命回复+35，彻底偏向生存。
+				}
+
+				Entry4: {
+					Title: 蝶变×2｜主动续航
+					Body: 每刀无条件产生一组共鸣蝴蝶；剑体命中敌人后还会继续追加，恢复不再依赖先命中。
+				}
+
+				Entry5: {
+					Title: 念动+夺取｜均衡进攻
+					Body: 念动负责远处压制，夺取负责近身后放大伤害；牺牲两边的全选质变换取适应性。
+				}
+
+				Entry6: {
+					Title: 屏障+蝶变｜双重保险
+					Body: 一层屏障承受伤害，一层蝶变恢复生命。单项不极端，但比单一防御机制更全面。
+				}
+			}
+
+			Page3: {
+				Structure: 3格可选3格全选、2+1主辅配置或1+1+1全功能配置。一般情况下，2+1是强度与功能最均衡的结构。
+
+				Entry1: {
+					Title: 夺取×3｜持续压制
+					Body: 全选取得1.7倍易伤上限，两层叠加又让成长更快、标记更久，适合持续近战输出。
+				}
+
+				Entry2: {
+					Title: 蝶变×3｜挥刀即共鸣
+					Body: 每次挥刀先产生完整共鸣蝴蝶群，命中每个敌人还会各追加一组，兼顾主动治疗和群体收益。
+				}
+
+				Entry3: {
+					Title: 夺取×2+念动｜攻守距离切换
+					Body: 夺取获得更快成长，念动保留远程弹幕编排。无法达到1.7倍，但不必始终贴身作战。
+				}
+
+				Entry4: {
+					Title: 屏障×2+蝶变｜稳健续航
+					Body: 15%减伤和15防御搭配蝶变治疗；放弃屏障全选，换来应对非接触伤害的恢复能力。
+				}
+
+				Entry5: {
+					Title: 多重×2+压缩｜弹幕进攻
+					Body: 提升固定分身的伤害，再以全选前60%的频率沿挥刀轨迹铺设压缩爆点；压缩爆点伤害同时降至80%，以覆盖换取专精峰值。
+				}
+
+				Entry6: {
+					Title: 念动+夺取+屏障｜全距离通用
+					Body: 远程弹幕、近战易伤和基础防御同时启用。没有全选质变，但任何战斗距离都有作用。
+				}
+			}
+
+			Page4: {
+				Structure: 4格优先考虑4格全选、2+2或2+1+1。3+1通常最尴尬：已经投入三格，却刚好失去最关键的全选质变。
+
+				Entry1: {
+					Title: 念动×4｜追踪火力网
+					Body: 三层额外念核组成密集追踪阵列，是最省操作、最稳定的持续远程路线。
+				}
+
+				Entry2: {
+					Title: 夺取×4｜近战极限
+					Body: 约4秒成长至最高1.7倍易伤，标记也最持久。必须持续用剑体命中，风险和回报都最高。
+				}
+
+				Entry3: {
+					Title: 屏障×4｜生存极限
+					Body: 25%减伤、25防御、接触伤害减半并获得生命回复+35；以远程战术能力换取最高容错。
+				}
+
+				Entry4: {
+					Title: 压缩×4｜永续刀盘
+					Body: 四段剑术彻底转化为持续回旋刀盘；按住左键不断旋转并沿真实剑路留下三倍持久的聚合旋风，松手后惯性停转。
+				}
+
+				Entry5: {
+					Title: 夺取×2+念动+蝶变｜通用进攻
+					Body: 易伤成长、远程弹幕和治疗同时存在。没有1.7倍上限，但日常输出最全面、空档最少。
+				}
+
+				Entry6: {
+					Title: 屏障×2+蝶变×2｜稳定生存
+					Body: 以中等减伤配合更多共鸣蝴蝶，不依赖屏障全选的接触减伤，也能处理持续受伤和队友恢复。
+				}
+
+				Entry7: {
+					Title: 多重×2+压缩×2｜双重弹幕
+					Body: 分身伤害和压缩叠层同时增强，但非全选压缩仍只有60%频率与80%阶段伤害；这是双机制覆盖，而非刀盘专精。
+				}
+
+				Entry8: {
+					Title: 念动+夺取+屏障+蝶变｜万用配置
+					Body: 四套首层机制同时运行，覆盖远程、近战增伤、减伤和治疗；最全面，但没有任何专精峰值。
+				}
+			}
+		}
+
+		MainMenu.DisplayName: 弗兰 · 转生成为魔剑
+
+		BossProgress: {
+			Title: 原版Boss进度调整器
+			Defeated: 已击败
+			Undefeated: 未击败
+			EntryHint: "{0} · {1}；点击切换"
+
+			Buttons: {
+				PreHardmode: 肉前
+				Hardmode: 困难模式
+				All: 全部
+				Invert: 反转
+			}
+
+			ButtonHints: {
+				PreHardmode: 批量设置或清除全部原版肉前Boss标记
+				Hardmode: 批量设置或清除全部原版困难模式Boss标记
+				All: 批量设置或清除全部原版Boss标记
+				Invert: 反转每一个独立的原版Boss标记
+			}
+
+			Names: {
+				KingSlime: 史莱姆王
+				EyeOfCthulhu: 克苏鲁之眼
+				EaterOfWorlds: 世界吞噬怪
+				BrainOfCthulhu: 克苏鲁之脑
+				QueenBee: 蜂王
+				Skeletron: 骷髅王
+				Deerclops: 独眼巨鹿
+				WallOfFlesh: 血肉墙
+				QueenSlime: 史莱姆皇后
+				Destroyer: 毁灭者
+				Twins: 双子魔眼
+				SkeletronPrime: 机械骷髅王
+				Plantera: 世纪之花
+				Golem: 石巨人
+				DukeFishron: 猪龙鱼公爵
+				EmpressOfLight: 光之女皇
+				LunaticCultist: 拜月教邪教徒
+				MoonLord: 月亮领主
+			}
+		}
+
+		Notices: {
+			ShiFuArrivalPickup: 靠近，拾起师父
+			IntroTitle: 【弗兰人物模式已启动】
+			IntroCombat: 按住左键，朝光标方向交替挥出轻斩和重斩。击败血肉墙后，每两刀放出一道光波。
+			IntroSkills: 右键发射师父，飞行中按左键可召回并接重击。
+			IntroEvolution:
+				'''
+				实际参与Boss击杀可吸收独立魔石；
+				按J打开魔石回廊，
+				决定师父、弗兰与师徒共鸣的长期进化方向
+				'''
+			IntroDash:
+				'''
+				已绑定弗兰冲刺键时仅按该键冲刺；
+				未绑定时双击左右方向键冲刺；
+				其他装备冲刺优先
+				'''
+			IntroPotential: 进入困难模式后，手持师父按 {0} 解放潜在能力。
+		}
+
+		Abilities: {
+			Dash: {
+				Bound: 【冲刺】按下 {0} 键进行强力冲刺（仅在未装配冲刺道具时有效）
+				Unbound: 【冲刺】双击左右键进行强力冲刺（仅在未装配冲刺道具时有效）
+			}
+
+			Flight: {
+				Locked: 【飞行】进入困难模式来解锁飞行
+				WingsEquipped: 【飞行】玩家已装备翅膀，默认关闭念动飞行
+				Enabled: 【飞行】已启用自动飞行（仅在未装配翅膀且在困难模式时有效）
+			}
+		}
+
+		Evolution: {
+			Title: 魔石回廊·自我进化
+			OpenHint: 打开魔石回廊（默认J）
+			Tooltip: 【魔石成长】按魔石回廊键开启
+			PointSummary: 可用 {0}　已投入 {1}　累计 {2}　当前阶段上限 {3}
+			Overview:
+				'''
+				点数由当前世界的Boss进度自动决定。
+				中央核心向上、左下、右下展开师父、
+				弗兰与师徒共鸣三组星座；
+				指向星点查看效果。
+				'''
+			MagicStoneAcquired: 获得魔石刻印·自我进化点 +{0}
+			NodeUnlocked: 自我进化：{0}
+			ResetFree: ✦ 单击免费重置 ✦
+			ResetEmpty: 尚未投入进化点
+			ResetLocked: 战斗中不能洗点
+
+			Branches: {
+				ShiFu: 师父·自我进化
+				Fran: 弗兰·黑猫进化
+				Bond: 师徒·共鸣
+			}
+
+			Status: {
+				None: 点击吸收此进化（Boss战和大招期间不可操作）
+				Active: 已吸收并生效
+				AlreadyUnlocked: 已吸收
+				MissingPrerequisite: 需要先吸收前置进化
+				StageLocked: 需要到达人物成长第{0}阶段
+				NotEnoughPoints: 自我进化点不足；继续挑战新的Boss
+				InCombat: Boss战、大招或死亡期间不能调整魔石回廊
+				InvalidNode: 无效的进化节点
+			}
+
+			Nodes: {
+				EdgeCalibration: {
+					DisplayName: 锋刃校准
+					Description:
+						'''
+						师父本体剑刃的攻击距离与判定范围提高6%；
+						不强化技能弹幕。
+						'''
+				}
+
+				ComboCalculation: {
+					DisplayName: 连击演算
+					Description:
+						'''
+						按顺序命中四段基础剑术时，
+						下一段剑刃直击伤害依次提高3%、6%、9%；
+						中断后重置。
+						'''
+				}
+
+				MagicStoneAnalysis: {
+					DisplayName: 魔石解析
+					Description:
+						'''
+						6秒内以四段基础剑术依次命中同一Boss，
+						使其被解析8秒；剑刃直击获得12点护甲穿透。
+						'''
+				}
+
+				SelfEvolution: {
+					DisplayName: 自我进化
+					Description:
+						'''
+						完成四段剑刃直击后储存一次进化回响；
+						下一轮第一剑追加50%伤害的近距离剑影，
+						且不会触发战术术式。
+						'''
+				}
+
+				CatStep: {
+					DisplayName: 猫步
+					Description:
+						'''
+						弗兰冲刺冷却由50帧降至42帧；
+						冲刺期间暂停基础连击的中断计时。
+						'''
+				}
+
+				AerialHunt: {
+					DisplayName: 立体狩猎
+					Description:
+						'''
+						主动冲刺键支持八方向冲刺：
+						优先采用方向输入，无输入时指向鼠标；
+						双击方向键仍保持水平冲刺。
+						'''
+				}
+
+				HuntingTempo: {
+					DisplayName: 猎场连携
+					Description:
+						'''
+						冲刺接触敌人后储存一次猎手节奏；
+						下一次师父本体挥砍的持续时间缩短12%。
+						'''
+				}
+
+				EvolvedFootwork: {
+					DisplayName: 进化之足
+					Description:
+						'''
+						冲刺命中新目标时返还当前剩余冷却的60%；
+						同一敌人180帧内只能触发一次。
+						'''
+				}
+
+				MindSync: {
+					DisplayName: 心念同步
+					Description: 基础四段连击的中断时间由70帧延长至105帧。
+				}
+
+				SharedRhythm: {
+					DisplayName: 共同步调
+					Description:
+						'''
+						按顺序进入第四段基础剑术时，
+						该段挥剑持续时间缩短12%。
+						'''
+				}
+
+				ResonantPull: {
+					DisplayName: 共鸣牵引
+					Description:
+						'''
+						师父本体剑刃命中普通敌人时，
+						将其小幅拉向剑锋；
+						Boss和完全抗击退目标不受影响。
+						'''
+				}
+
+				OneAsSword: {
+					DisplayName: 人剑一体
+					Description:
+						'''
+						不受伤完成四段剑刃直击后，
+						基础挥剑速度与剑刃范围提高10%，持续5秒；
+						受伤立即结束。
+						'''
+				}
+
+				ArcaneCirculation: {
+					DisplayName: 术式循环
+					Description:
+						'''
+						携带师父时魔力消耗降低8%；
+						师父本体剑刃的距离在锋刃校准基础上
+						再提高4%。
+						'''
+				}
+
+				DeeperAnalysis: {
+					DisplayName: 深层解析
+					Description:
+						'''
+						已解析Boss承受剑刃直击时的护甲穿透
+						由12提高至18；进化回响伤害由50%提高至70%。
+						'''
+				}
+
+				SwordSaintReasoning: {
+					DisplayName: 剑圣演算
+					Description:
+						'''
+						师父本体剑刃直击伤害提高6%；
+						连击演算的三段增幅由3%/6%/9%
+						提高至4%/8%/12%。
+						'''
+				}
+
+				FelineReflex: {
+					DisplayName: 猫之反射
+					Description:
+						'''
+						弗兰冲刺冷却由42帧进一步降至38帧；
+						携带师父时移动速度提高5%。
+						'''
+				}
+
+				SkyHunter: {
+					DisplayName: 天空猎手
+					Description:
+						'''
+						弗兰主动冲刺速度提高10%，
+						八方向冲刺更适合空中追击与脱离。
+						'''
+				}
+
+				PredatorSight: {
+					DisplayName: 捕食者之眼
+					Description: 冲刺接触伤害由技能基础伤害的120%提高至140%。
+				}
+
+				PhantomStep: {
+					DisplayName: 幻影步
+					Description:
+						'''
+						每次主动冲刺额外获得4帧碰撞伤害免疫，
+						使贴身穿越敌人更加稳定。
+						'''
+				}
+
+				BlackCatAwakening: {
+					DisplayName: 黑猫觉醒
+					Description:
+						'''
+						冲刺冷却降至34帧、总速度增幅提高至15%、
+						接触伤害提高至150%；
+						进化之足返还75%冷却，
+						猎手节奏缩短下一剑18%。
+						'''
+				}
+
+				SharedMana: {
+					DisplayName: 魔力共享
+					Description: 携带师父时最大魔力提高20。
+				}
+
+				SharedVision: {
+					DisplayName: 视界共享
+					Description: 基础四段连击的中断时间由105帧进一步延长至125帧。
+				}
+
+				HarmonicGuard: {
+					DisplayName: 共鸣守护
+					Description: 携带师父时获得3点防御与2%伤害减免。
+				}
+
+				SoulBridge: {
+					DisplayName: 灵魂桥梁
+					Description: 共鸣牵引对普通敌人的牵引强度提高40%。
+				}
+
+				SynchronizedVolley: {
+					DisplayName: 同步齐射
+					Description:
+						'''
+						携带师父时魔法伤害提高6%，
+						强化师父释放的战术术式与弹幕。
+						'''
+				}
+
+				LimitResonance: {
+					DisplayName: 极限共鸣
+					Description: 黑天虎大招能量的自然积攒速度提高20%。
+				}
+
+				MutualGrowth: {
+					DisplayName: 共同成长
+					Description:
+						'''
+						人剑一体的挥剑速度与剑刃范围增幅
+						由10%提高至12%，持续时间由5秒延长至7秒。
+						'''
+				}
+
+				EternalContract: {
+					DisplayName: 永恒契约
+					Description:
+						'''
+						携带师父时所有伤害提高5%，
+						并额外获得20最大魔力与3点防御。
+						'''
+				}
+			}
+		}
+
+		Configs: {
+			FranServerConfig: {
+				DisplayName: 弗兰战术设置
+
+				AllowSkillCombinations: {
+					Label: 允许技能相互组合
+					Tooltip: 默认关闭。关闭时左键和右键各装备一个独立技能，使用旧版四槽全选效果；开启后恢复共享的叠层和混搭轮盘，按世界进度最多四槽。
+				}
+			}
+
+			FranClientConfig: {
+				DisplayName: 弗兰客户端设置
+
+				EnablePlayerTextureReplacement: {
+					Label: "[i:FamiliarShirt] 启用弗兰人物贴图替换"
+					Tooltip:
+						'''
+						默认开启；背包中携带师父时，自动显示弗兰外观。
+						关闭后恢复原有装备或时装外观，不影响师父的战斗能力。
+						三件弗兰时装仍可单独穿戴，不受此开关影响。
+						'''
+				}
+
+				EnableFranVoice: {
+					Label: "[i:Megaphone] 启用弗兰配音"
+					Tooltip: 默认关闭。启用后读取 tModLoader 存档目录内 FranVoice 文件夹里的本地配音。没有素材时保留原游戏声音。
+				}
+
+				EnableCustomMainMenu: {
+					Label: 启用自定义主菜单界面
+					// Tooltip: ""
+				}
+
+				EnableCustomFont: {
+					Label: "[i:Book] 启用自定义字体"
+					Tooltip: 默认关闭；开启后统一控制弗兰自定义字体替换
+				}
+
+				EnableModIconFlicker: {
+					Label: "[i:FallenStar] 启用模组图标闪烁"
+					Tooltip: 默认开启；关闭后模组列表中的Fran图标恢复为完全静态
+				}
+
+				EnableVideoPlayback: {
+					Label: "[i:MusicBox] 启用剧情视频播放"
+					Tooltip: 默认关闭
+				}
+
+				AlwaysFloatShiFu: {
+					Label: "[i:MagicMirror] 师父会始终浮空"
+					Tooltip:
+						'''
+						默认关闭；开启后，即便不手持师父
+						师父也会浮在玩家身后
+						'''
+				}
+
+				CarryShiFuOnBack: {
+					Label: "[i:Katana] 师父会背在身后"
+					Tooltip:
+						'''
+						默认开启；手持师父且未攻击时
+						师父会倾斜背在玩家身后
+						'''
+				}
+
+				HideUltimateGauge: {
+					Label: "[i:InvisibilityPotion] 隐藏潜在能力能量条"
+					Tooltip:
+						'''
+						大招能量条默认显示在屏幕最顶端中央；
+						仅在不想显示时开启此项
+						'''
+				}
+
+				AllowUltimateGaugeDragging: {
+					Label: "[i:Toolbox] 允许拖动大招能量条"
+					Tooltip:
+						'''
+						默认关闭；开启后可用鼠标左键
+						直接拖动能量条，位置会随角色存档保存
+						打开背包或自动暂停时也可拖动
+						'''
+				}
+			}
+		}
+
+		Stages: {
+			Current:
+				'''
+				当前成长：
+				{0}
+				'''
+			Next:
+				'''
+				下一成长（{0}）：
+				{1}
+				'''
+
+			Stage1: {
+				Unlock: 开局即可使用
+				Summary:
+					'''
+					第一阶段·相遇与成型：
+					四段近战、念动弹射、技能夺取与魔力屏障
+					'''
+			}
+
+			Stage2: {
+				Unlock: 击败骷髅王后解锁
+				Summary: 第二阶段·浮游岛与共鸣：解锁多重分体与蝶变共鸣
+			}
+
+			Stage3: {
+				Unlock: 进入困难模式后解锁
+				Summary: 第三阶段·席德兰内战：解锁雷链
+			}
+
+			Stage4: {
+				Unlock: 击败全部机械三王后解锁
+				Summary: 第四阶段·黑天虎之路：解锁压缩居合与雷神之锤
+			}
+		}
+
+		Skills: {
+			TelekineticCatapult: {
+				DisplayName: 念动弹射
+				UnlockCondition: 默认解锁
+				Description:
+					'''
+					四段剑术始终完整保留；
+					根据当前世界进度，
+					重新编排念压核、折念刃、
+					强化念核与天降星球
+					'''
+				FirstLayer: 单层：按当前时期运行四刀弹幕编排；念核始终追踪，未全选时集中发射
+				AdditionalLayer: 叠层：每层增加一枚念压核
+				FullLoadout: 全选：念核向外散射，形成密集追踪阵列
+
+				CurrentState: {
+					Stage0: 单层：一念核｜二延核｜三双核｜四重核
+					Stage1: 单层：一念核｜二折刃｜三双核折刃｜四双折刃
+					Stage2: 单层：一强化核｜二强化核折刃｜三三枚强化核｜四重强化核
+					Stage3: 单层：一双强化核｜二强化核折刃｜三四枚强化核｜四强化核折刃
+					Stage4: 单层：一双强化核｜二强化核折刃｜三四枚强化核｜四强化核；每两轮第四刀附带星球轰击
+				}
+			}
+
+			SkillTaker: {
+				DisplayName: 技能夺取者
+				UnlockCondition: 默认解锁
+				Description:
+					'''
+					剑击命中时施加夺取印记；
+					持续攻击会逐渐提高目标易伤，并夺取其碰撞伤害；
+					夺取伤害附加至师父面板，最多为当前面板的50%，持续5秒
+					每命中一个敌人释放两枚灵弹，每刀最多二十枚；
+					灵弹追踪附近最近的敌人，持续命中可刷新印记与夺取伤害
+					'''
+				FirstLayer: 单层：持续攻击使目标易伤最高提升至1.18倍
+				AdditionalLayer: 叠层：易伤提升更快，标记维持更久
+				FullLoadout: 全选：易伤倍率上限提升至1.42倍
+			}
+
+			MagicBarrier: {
+				DisplayName: 魔力屏障
+				UnlockCondition: 击败克苏鲁之眼后解锁
+				Description:
+					'''
+					自动生成环绕自身的球形魔力屏障；
+					第一层提供10%伤害减免与10点防御，
+					后续每层增加5%伤害减免与5点防御；
+					基础防御与减伤在屏障破裂后依旧保留；
+					屏障存在时，总防御力翻倍；
+					第一层拥有5点耐久，每个额外层增加1点耐久上限；
+					受到碰撞、弹幕或陷阱等伤害后扣除1点耐久并反击，
+					正常享受受击无敌时间，避免连续瞬间扣除耐久；
+					受伤后等待3秒，再每1.5秒恢复1点耐久，
+					再次受伤会重新计时；耐久耗尽后2.5秒重构；
+					全选且屏障存在时，敌人接触伤害减半，生命回复增加35
+					'''
+				FirstLayer: 单层：减伤10%，防御增加10点，屏障耐久5点；有盾时总防御翻倍
+				AdditionalLayer: 叠层：每层增加5%减伤、5点防御与1点屏障耐久上限
+				FullLoadout: 全选：屏障存在时接触伤害减半，生命回复增加35
+			}
+
+			MultipleBodyCreation: {
+				DisplayName: 多重分体
+				UnlockCondition: 击败骷髅王后解锁
+				Description:
+					'''
+					四刀依次在身后召唤4、2、4、6个师父分身，
+					生成时锁定鼠标方向，起冲前锁定前方20°内敌人并有限追踪；
+					命中立即消失并展开蓝色矩阵；
+					每刀分身总伤害相同，叠层只提高伤害
+					'''
+				FirstLayer: 单层：四刀依次召唤4／2／4／6个分身
+				AdditionalLayer: 叠层：只提高分身伤害，数量不变
+				FullLoadout: 全选：分体突进速度更快
+			}
+
+			BlueResonance: {
+				DisplayName: 蝶变共鸣
+				UnlockCondition: 击败血肉墙后解锁
+				Description:
+					'''
+					剑击命中时迸发亮蓝色共鸣蝴蝶；
+					有玩家受伤时追踪玩家并治疗，
+					全员满血时追踪敌人造成伤害
+					'''
+				FirstLayer: 单层：命中释放可治疗或伤敌的共鸣蝴蝶
+				AdditionalLayer: 叠层：每层增加一只共鸣蝴蝶
+				FullLoadout: 全选：每次挥刀都会释放共鸣蝴蝶，无需命中敌人
+			}
+
+			ThunderChain: {
+				DisplayName: 雷链
+				UnlockCondition: 击败任意一个机械Boss后解锁
+				Description:
+					'''
+					第一刀布置电路，后续三刀降下多道闪电；
+					每道雷分别标记一个敌人，目标不足时落向周围空处；
+					落点产生范围爆炸，同一爆炸对每个敌人只造成一次伤害；
+					第四刀进一步增加雷数。击败石巨人后，完整完成四段雷链会在阵心正上方召唤一柄雷神之锤，蓄力 25 帧后垂直砸下
+					'''
+				FirstLayer: 单层：挥剑召来雷链与追踪落雷
+				AdditionalLayer: 叠层：增加伴随雷和追踪目标数量
+				FullLoadout: 全选：闪电替换为更宽的树状落雷，并提高伤害
+			}
+
+			PressurizedQuickdraw: {
+				DisplayName: 压缩居合
+				UnlockCondition: 击败世纪之花后解锁
+				Description:
+					'''
+					四段剑术沿剑弧留下压缩爆点；
+					全选后四段剑术化为持续刀盘，
+					按住左键永续回旋，松开后惯性停转
+					'''
+				FirstLayer: 单层：剑弧引爆压缩空气
+				AdditionalLayer: 叠层：提高压缩爆点伤害
+				FullLoadout: 全选：持续挥舞大剑，聚合体大幅延长，击杀敌人回复生命值
+			}
+
+			ThorsHammer: {
+				DisplayName: 雷神之锤
+				UnlockCondition: 击败石巨人后解锁
+				Description:
+					'''
+					四段剑术完整进行两轮后，
+					在头顶随机位置召唤法阵，雷神之锤逐渐显形并旋转蓄力；
+					出锤瞬间锁定鼠标最近的可攻击敌人，优先选择可攻击的Boss。
+					若全部可用槽均为雷神之锤，
+					则完成一轮四刀即可释放；
+					雷神之锤从法阵飞向目标，命中时向四周迸发蓝色雷电
+					并引发大范围雷陨冲击；视野内无有效目标时砸向出锤瞬间的鼠标位置；下雨时锤击伤害翻倍
+					'''
+				FirstLayer: 单层：完成两轮四刀后召唤雷神之锤
+				AdditionalLayer: 叠层：提高雷神之锤伤害
+				FullLoadout: 全选：缩短锤击间隔
+			}
+		}
+
+		Projectiles: {
+			FranKineticBurst.DisplayName: 念动弹射·强化
+			FlightEdge.DisplayName: 师父 · 属性剑
+			ShiFuFlight.DisplayName: 师父 · 念动飞剑
+			FranSpinningDisc.DisplayName: 转盘攻击
+			// AirDrawSlashProjectile.DisplayName: Air Draw Slash Projectile
+			// FloatingSwordArrayProjectile.DisplayName: Floating Sword Array Projectile
+			// FloatingSwordLaser.DisplayName: Floating Sword Laser
+			// FloatingShiFuVisual.DisplayName: Floating ShiFu Visual
+			// FranBurst.DisplayName: Fran Burst
+			// FranDashTrail.DisplayName: Fran Dash Trail
+			// HeldShiFuVisual.DisplayName: Held ShiFu Visual
+			// LightningSpearProjectile.DisplayName: Lightning Spear Projectile
+			// MagicBarrierProjectile.DisplayName: Magic Barrier Projectile
+			// ShipCutterProjectile.DisplayName: Ship Cutter Projectile
+			// SkillTakerPhantom.DisplayName: Skill Taker Phantom
+			// SkillTakerSoul.DisplayName: Skill Taker Soul
+			FranLightningStrikeVisual.DisplayName: 裂空雷光
+			// FranUltimateController.DisplayName: Black Heavenly Tiger Execution
+			// FranUltimateReadySigil.DisplayName: Ultimate Ready Sigil
+			// FranUltimateExecutionSeal.DisplayName: Ultimate Execution Seal
+			// FranUltimateStrikeBeat.DisplayName: Ultimate Strike Beat
+			// FranUltimateSpectatorBlade.DisplayName: Ultimate Spectator Blade
+			// ShiFuSlashWave.DisplayName: ShiFu Slash Wave
+			// ShiFuSwing.DisplayName: ShiFu Swing
+			// TelekineticCannonProjectile.DisplayName: Telekinetic Cannon Projectile
+			// ThorsHammerBolt.DisplayName: Thors Hammer Bolt
+			// ThorsHammerMarker.DisplayName: Thors Hammer Marker
+			// FlameFangAuraVisual.DisplayName: Flame Fang Aura Visual
+			// ShiFuPiercingWave.DisplayName: ShiFu Piercing Wave
+			// ShiFuCrescentWave.DisplayName: ShiFu Crescent Wave
+			// ShiFuCompressionWave.DisplayName: ShiFu Compression Wave
+			// ShiFuStarlightMass.DisplayName: ShiFu Starlight Mass
+			// FranDeathVisual.DisplayName: Fran Death Visual
+			// ShiFuResonanceEcho.DisplayName: ShiFu Resonance Echo
+			// FranHeartSeekerProjectile.DisplayName: Fran Heart Seeker Projectile
+			// ShiFuSwingRebuild.DisplayName: ShiFu Swing Rebuild
+			// FranWindField.DisplayName: Fran Wind Field
+			// FranTelekineticReturnBlade.DisplayName: Fran Telekinetic Return Blade
+			// FranSkillSealDetonation.DisplayName: Fran Skill Seal Detonation
+			// FranReplaySlash.DisplayName: Fran Replay Slash
+			// FranLightningBranches.DisplayName: Fran Lightning Branches
+			// FranHammerBeacon.DisplayName: Fran Hammer Beacon
+			// FranFireScar.DisplayName: Fran Fire Scar
+			// FranCompressedCut.DisplayName: Fran Compressed Cut
+			// FranBlueResonanceEcho.DisplayName: Fran Butterfly Resonance Echo
+			// FranBarrierCounterCut.DisplayName: Fran Barrier Counter Cut
+			// FranAutoBarrierProjectile.DisplayName: Fran Auto Barrier Projectile
+			// FranCompressionNode.DisplayName: Fran Compression Node
+			FranQuickdrawDiscHoldout.DisplayName: 压缩居合刀盘
+			// FranRicochetLightning.DisplayName: Fran Ricochet Lightning
+			Telekinetic_CondensedMindCore.DisplayName: 凝念核
+			FranSkillTakerWisp.DisplayName: 夺取灵弹
+			FranShiFuPhantomBlade.DisplayName: 师父幻影剑
+			FranThunderDropVisual.DisplayName: 天降雷迹
+			FranPressurizedTerraWave.DisplayName: 压缩泰拉光波
+			FranThorsHammerDrop.DisplayName: 雷神之锤坠击
+			// FranCompressionAirburst.DisplayName: Fran Compression Airburst
+			// FranSpectatorPetalProjectile.DisplayName: Fran Spectator Petal Projectile
+			// FranSpectatorRibbonProjectile.DisplayName: Fran Spectator Ribbon Projectile
+			// FranTelekineticLineStrike.DisplayName: Fran Telekinetic Line Strike
+			// FranEvolutionEchoSlash.DisplayName: Fran Evolution Echo Slash
+			// FranEvolutionUnlockSigil.DisplayName: Fran Evolution Unlock Sigil
+			// FranMagicStoneAbsorptionVfx.DisplayName: Fran Magic Stone Absorption Vfx
+			// FranThunderGroundArcVisual.DisplayName: Fran Thunder Ground Arc Visual
+			// FranUltimateBlackRiftLaser.DisplayName: Fran Ultimate Black Rift Laser
+			// FranUltimateDashLaunch.DisplayName: Fran Ultimate Dash Launch
+			// FranUltimateSlashResidue.DisplayName: Fran Ultimate Slash Residue
+			// FranUltimateTargetField.DisplayName: Fran Ultimate Target Field
+			Telekinetic_GravityStarfall.DisplayName: 引力星陨
+			Telekinetic_GravityStarfallExplosion.DisplayName: 引力星陨爆炸
+			// FranTelekineticFlightVisual.DisplayName: Telekinetic Flight Visual
+			// FranTacticalEjecta.DisplayName: Fran Tactical Ejecta
+			Telekinetic_Flash.DisplayName: 瞬光闪
+			// FranBlackTigerImpactVisual.DisplayName: Fran Black Tiger Impact Visual
+			// FranThunderCircuitFinisher.DisplayName: Fran Thunder Circuit Finisher
+			// FranThunderCircuitLink.DisplayName: Fran Thunder Circuit Link
+			// FranThunderCircuitNode.DisplayName: Fran Thunder Circuit Node
+			// FranThunderStrikeProjectile.DisplayName: Fran Thunder Strike Projectile
+			Telekinetic_DestructiveWave.DisplayName: 破坏性波浪
+			// FranFlatLightningVisual.DisplayName: Fran Flat Lightning Visual
+			ShiFuArrivalProjectile.DisplayName: 师父·雷霆降临
+			// FranCoreTerraImpact.DisplayName: Fran Core Terra Impact
+			// FranCoreTerraSlash.DisplayName: Fran Core Terra Slash
+			// FranCoreTerraSlashCreator.DisplayName: Fran Core Terra Slash Creator
+			// FranCoreImpactBurst.DisplayName: Fran Core Impact Burst
+			// FranThunderImpactExplosion.DisplayName: Fran Thunder Impact Explosion
+			// FranThunderBudgetStrike.DisplayName: Fran Thunder Budget Strike
+			// FranCompanion.DisplayName: Fran Companion
+			FranPhantomMatrixImpact.DisplayName: 分身矩阵冲击
+			// FranSingularityShard.DisplayName: Fran Singularity Shard
+			// FranSingularitySmoke.DisplayName: Fran Singularity Smoke
+			// FranSingularityUltimate.DisplayName: Fran Singularity Ultimate
+			// SustainedBlackHole.DisplayName: Sustained Black Hole
+			// FranVigilMeteor.DisplayName: Fran Vigil Meteor
+			// FranVigilSwing.DisplayName: Fran Vigil Swing
+			// FranVigilWave.DisplayName: Fran Vigil Wave
+			// FranOrbitingDiscBlade.DisplayName: Fran Orbiting Disc Blade
+			// Telekinetic_EmissionWave.DisplayName: Telekinetic_ Emission Wave
+			// FranAwakeningAura.DisplayName: Fran Awakening Aura
+			// FranAwakeningSkyStrike.DisplayName: Fran Awakening Sky Strike
+			// FranBlackRoar.DisplayName: Fran Black Roar
+			// FranBlackThunderChaser.DisplayName: Fran Black Thunder Chaser
+			// FranChargedLaser.DisplayName: Fran Charged Laser
+			// FranDivineWrathStrike.DisplayName: Fran Divine Wrath Strike
+			// FranStarBarrier.DisplayName: Fran Star Barrier
+			// FranStarBlinkSlash.DisplayName: Fran Star Blink Slash
+			// FranStarCloneSword.DisplayName: Fran Star Clone Sword
+			// FranStarDashFx.DisplayName: Fran Star Dash Fx
+			// FranStarDashImpact.DisplayName: Fran Star Dash Impact
+			// FranStarTelekineticCut.DisplayName: Fran Star Telekinetic Cut
+			// FranStarThunderStrike.DisplayName: Fran Star Thunder Strike
+		}
+	}
+}

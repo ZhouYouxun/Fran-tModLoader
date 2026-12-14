@@ -1,0 +1,40 @@
+using System;
+using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
+using Terraria;
+
+namespace FranMod.Particles;
+
+// 主贴图与类同名；资源授权记录统一保存在 Particles/README.md。
+internal sealed class FranSmallBloomParticle : FranParticle
+{
+    private readonly float startSize;
+    private readonly float endSize;
+
+    public FranSmallBloomParticle(Vector2 position, Vector2 velocity, Color color, float startSize,
+        float endSize, int lifetime)
+    {
+        Position = position;
+        Velocity = velocity;
+        Color = color;
+        this.startSize = MathHelper.Clamp(startSize, 3f, 40f);
+        this.endSize = MathHelper.Clamp(endSize, 1f, 32f);
+        Lifetime = Math.Max(4, lifetime);
+        Rotation = velocity.ToRotation();
+    }
+
+    protected override void iHateAI_Update()
+    {
+        Velocity *= 0.91f;
+        Rotation += 0.035f;
+    }
+
+    public override void iHateAI_Draw(SpriteBatch spriteBatch)
+    {
+        float fade = MathF.Sin(Completion * MathHelper.Pi);
+        float smooth = Completion * Completion * (3f - 2f * Completion);
+        float size = MathHelper.Lerp(startSize, endSize, smooth);
+        FranParticleAssets.iHateAI_DrawParticlePixels(spriteBatch, nameof(FranSmallBloomParticle), Position,
+            Color * (0.70f * fade), Rotation, Vector2.One * size);
+    }
+}

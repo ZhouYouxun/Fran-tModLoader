@@ -1,0 +1,1213 @@
+Mods: {
+	Fran: {
+		Companion: {
+			Title: Fran · Companion Tactics
+			Automatic: Adapt automatically
+			Manual: Manual command
+			Current: Active tactic: {0}
+			Hint: Changes apply after the combo · Right-click / Esc to close
+			Hover: Fran [{0} · {1}] Right-click to choose a tactic
+			Dismiss: Dismiss Fran
+			Locked: " [Locked]"
+			ManualOnly: " [Manual only]"
+		}
+
+		Items: {
+			FranVanityHead: {
+				DisplayName: Fran's Cat-Ear Hairpiece
+				Tooltip: Fran vanity set · Head
+			}
+
+			FranVanityBody: {
+				DisplayName: Fran's Shirt
+				Tooltip: Fran vanity set · Body
+			}
+
+			FranVanityLegs: {
+				DisplayName: Fran's Legwear
+				Tooltip: Fran vanity set · Legs
+			}
+
+			Foreword: {
+				DisplayName: Foreword
+				Tooltip:
+					'''
+					Hello, and welcome to Fran!
+					This mod is inspired by Fran and ShiFu from the anime
+					Reincarnated as a Sword, and is made and maintained by me alone.
+					I hope to give this duo an adventure of their own in Terraria.
+
+					I'd also like to share a few thoughts about their abilities:
+					Animation and games express things in different ways.
+					An ability that shines in a story may not fit Terraria's
+					combat, exploration, or progression if brought over unchanged.
+					So, while doing my best to preserve what makes these characters
+					special, I will adapt, leave out, or redesign certain abilities
+					to suit the game. Not every ability from the original will
+					appear here, and those that do may work differently.
+
+					I've poured everything I can into this mod as a solo creator,
+					and I hope you enjoy it.
+					Thank you for playing. May Fran and ShiFu bring a little
+					more joy to your journey. Have a wonderful adventure!
+					'''
+			}
+
+			ShiFu: {
+				DisplayName: ShiFu
+				Tooltip:
+					'''
+					Hold left click to alternate light and heavy slashes toward the cursor
+					Hold right click to throw. The target takes a close slash’s damage, with weaker hits along the path
+					Left click mid-flight to recall into a heavy sweep. Close slashes deal 25% more damage
+					'''
+				Element0: Defeat Skeletron to unlock the elemental edge
+				Element1: Wind edge · Throws and recalls pull in nearby foes
+				Element2: Flame edge · Blade strikes ignite enemies
+				Element3: Thunder edge · Waves call small bolts on first hit. Blade hits erupt in a larger lightning flash
+				UltimateLocked: Unlock Potential Release in Hardmode
+				UltimateTooltip: Press {0} with ShiFu to enhance speed, damage, reach and mobility for 10s (90s cooldown)
+				UnboundKey: Unbound
+				SkillTaker: Skill Taker: defeat bosses to take their skills on the Star Map. Press {0} or right-click ShiFu in your inventory to open it
+				DashDoubleTap: Double-tap ← or →
+				ActiveDash: Dash [{0}]: ram an enemy for one heavy hit and bounce off
+				ActiveDashPierce: Piercing Dash [{0}]: high-speed ram, immune to contact damage, passes through enemies
+				ActiveLaser: Charged Laser [{0}]: charge with Master in hand, left-click to fire an 8-tile-thick beam (40 s cooldown)
+				DashUpgradeHint: "  └ Defeat the Twins to upgrade into Piercing Dash"
+				ActiveBlink: Short-Range Teleport [{0}]: blink toward the cursor and slash on landing (6 s cooldown)
+				ActivePotential: Potential Release [{0}]: 10 s of boosted speed, damage, reach and mobility (90 s cooldown)
+				AwakeningHint: "  └ Defeat Golem to awaken into Awakening: Black Thunder"
+				ActiveAwakening: Awakening: Black Thunder [{0}]: 10 s, ×1.4 damage, every swing calls black lightning from the sky
+				ActivePrincess: Black Thunder Princess [{0}]: 14 s, ×1.5 damage, stronger sky lightning, chasers and roar
+				LockedSkill: Defeat {0} to unlock this skill ({1})
+				PotentialName: Potential Release
+				ShiftHint: Hold Shift to show more passives
+				GoldenEvolutionRoad: We will once again set foot on the road of evolution, a road without end
+			}
+
+			StrategyGuideBook: {
+				DisplayName: Strategy Guide
+				Tooltip:
+					'''
+					Left-click to open ShiFu's tactic loadout guide
+					Browse recommended setups for two, three, or four available tactic slots
+					Right-click inside the guide or click the top-right button to close it
+					'''
+			}
+
+			ShiFuExcavationTool: {
+				DisplayName: ShiFu — Excavation Form
+				Tooltip:
+					'''
+					ShiFu reshapes itself into a restrained utility form for exploration
+					Left click uses the pickaxe; right click uses the hamaxe
+					Supports automatic reuse and vanilla Smart Cursor
+					Its tool performance grows with world progression, but it cannot use ShiFu's combat skills
+					Granted automatically when you first obtain ShiFu
+					'''
+			}
+
+			VanillaBossProgressAdjuster: {
+				DisplayName: Vanilla Boss Progress Adjuster
+				Tooltip:
+					'''
+					Developer tool: use to open the vanilla-only boss progress panel
+					Click a portrait to set or clear that world's defeated flag; footer buttons change whole phases
+					Multiplayer changes are validated and applied by the server
+					This changes progression flags only and does not undo permanent world conversion
+					'''
+			}
+
+			ShiFuArrivalDebugger: {
+				DisplayName: ShiFu Arrival Debugger
+				Tooltip:
+					'''
+					Cheat-only developer tool; it has no recipe
+					Left click to replay the full arrival near the cursor
+					Bypasses the delay, surface and one-time eligibility checks
+					Does not consume your character's normal arrival opportunity
+					Reusable; each use creates a ShiFu that anyone can pick up
+					'''
+			}
+		}
+
+		Rarities.ShiFuPrismaticRarity.DisplayName: Master-and-Disciple Prismatic
+
+		ToolProgression: {
+			Current: Current stage: {0} | Pickaxe {1} · Axe {2}% · Hammer {3} · Reach +{4} · Use time {5}
+			Next: Next evolution: {0}
+			FinalStage: Final excavation form reached
+
+			Stages: {
+				Stage0: Initial Form
+				Stage1: Evil-Ore Adaptation
+				Stage2: Dungeon Excavation
+				Stage3: Hardmode Reconstruction
+				Stage4: Mechanical Analysis
+				Stage5: Jungle Resonance
+				Stage6: Temple Demolition
+				Stage7: Lunar Final Form
+			}
+
+			Unlocks: {
+				Stage1: Defeat the Eater of Worlds or Brain of Cthulhu
+				Stage2: Defeat Skeletron
+				Stage3: Defeat the Wall of Flesh and enter Hardmode
+				Stage4: Defeat all three mechanical bosses
+				Stage5: Defeat Plantera
+				Stage6: Defeat Golem
+				Stage7: Defeat the Moon Lord
+			}
+		}
+
+		Buffs: {
+			FranParalyticVenomBuff: {
+				DisplayName: Paralytic Venom
+				Description: Movement slowed
+			}
+
+			FranRapidRegenBuff: {
+				DisplayName: Rapid Regeneration
+				Description: Rapidly regenerating life
+			}
+
+			FranAfterglowDebuff: {
+				DisplayName: Black Thunder Afterglow
+				Description: Awakening backlash: -15% movement speed, potential cannot charge
+			}
+
+			BlackCatWarriorBuff: {
+				DisplayName: Black Cat Warrior Instinct
+				Description: Immune to fall damage, improved night vision, +10% melee damage and attack speed
+			}
+		}
+
+		Keybinds: {
+			StarMap.DisplayName: Skill Taker Star Chart
+			StarBlink.DisplayName: Short-Range Teleport
+			StarLaser.DisplayName: Charged Laser
+			FlightPotential.DisplayName: Potential Release
+			FranDash.DisplayName: Fran Dash
+			MagicStoneCorridor.DisplayName: ShiFu's Magic-Stone Corridor
+		}
+
+		UI: {
+			AwakeningActive: Awakening · {0}s
+			PrincessActive: Black Thunder Princess · {0}s
+			AwakeningReady: Awakening · Ready
+			Afterglow: Afterglow · {0}s
+			UltimateCharge: Potential {0}%
+			PotentialActive: Released · {0}s
+			UltimateReady: Potential ready
+			PureSwordsmanship: Pure Swordsmanship Core
+			PureSwordsmanshipDescription: Empty every lower slot to use pure swordsmanship. ShiFu's four-part combo always remains; tactics are layered onto it rather than replacing it
+			PureSwordsmanshipLine1: Empty every tactic slot to use pure swordsmanship
+			PureSwordsmanshipLine2: ShiFu's four-cut combo always remains
+			TacticSlots: Tactic slots: {0}/{1}
+			TacticControls: Press "{0}" again or open inventory to close this interface
+			SingleTacticMode: Single tactics: one per mouse button, each at full-loadout strength
+			SingleTacticControls: Left/right click a tactic to assign it. Click a slot below to clear it.
+			SingleTacticSummary: Left: {0} | Right: {1}
+			TacticLeftButton: Left click
+			TacticRightButton: Right click
+			NoTactic: Unequipped
+			TacticEquipped: Equipped: {0} x{1}
+			TacticUnequipped: Removed: {0} (x{1} remaining)
+		}
+
+		StarMap: {
+			Title: Scars Among the Stars
+			Subtitle: Every foe this blade has felled left its name in the night sky
+			UpgradeTitle: Upgrade · {0} → {1}
+			Hidden: ？？？
+			Close: Close
+			Overview: Each boss is a real constellation · click one to zoom in and see its shape and unlock status
+			CloseHint: Press {0}, Esc, right-click or click outside to close
+			Locked: Not lit · Source: {0}
+			LockedHint: Defeat this boss to light the constellation and take its skills.
+			Source: Source: {0}
+			UpgradeActive: Upgraded · {0}: {1}
+			UpgradeNext: Upgrade: defeat {0} → {1}
+			NewStar: Skill Taker · A new star is lit: {0} (press {1} to open the chart)
+			Tooltip: Press {0} or right-click in the inventory to open the Skill Taker chart
+			DashLocked: Dash: unlocked by defeating the Eye of Cthulhu
+			Back: ‹ Back to chart
+			ClickToView: Click to zoom into this constellation
+			Grants: Grants: {0}
+			StatusUnlocked: ✦ Unlocked
+			StatusUpgraded: ✦ Upgraded
+			StatusLocked: Defeat {0} to unlock
+			ConstellationOf: Constellation of {0}
+
+			Constellations: {
+				KingSlime: {
+					Name: Northern Crown
+					Reason: The crown of the northern sky — the King Slime's crown.
+				}
+
+				EyeOfCthulhu: {
+					Name: Perseus
+					Reason: Perseus carries Medusa's head; Algol has been called the Demon's Eye since antiquity.
+				}
+
+				WorldEvil: {
+					Name: Scorpius
+					Reason: Its segmented tail curls like the Eater of Worlds, and red Antares is a crimson heart.
+				}
+
+				QueenBee: {
+					Name: Musca
+					Reason: This constellation was first named Apis — the bee.
+				}
+
+				Skeletron: {
+					Name: Boötes
+					Reason: The Herdsman keeps watch, like Skeletron guarding the dungeon door.
+				}
+
+				Deerclops: {
+					Name: Ursa Major
+					Reason: The great beast of the frozen north.
+				}
+
+				WallOfFlesh: {
+					Name: Hydra
+					Reason: The largest constellation, a many-headed monster stretched across the sky like a wall.
+				}
+
+				QueenSlime: {
+					Name: Cassiopeia
+					Reason: The queen upon her throne.
+				}
+
+				Twins: {
+					Name: Gemini
+					Reason: Twin brothers, just like the two mechanical eyes.
+				}
+
+				Destroyer: {
+					Name: Draco
+					Reason: A long dragon winding around the pole, segment by segment.
+				}
+
+				SkeletronPrime: {
+					Name: Cepheus
+					Reason: The king — the Prime above Skeletron.
+				}
+
+				Plantera: {
+					Name: Virgo
+					Reason: The goddess of harvest and growing things; Spica is the ear of wheat in her hand.
+				}
+
+				Golem: {
+					Name: Leo
+					Reason: The house of the Sun — the Lihzahrd sun temple and its stone guardian.
+				}
+
+				DukeFishron: {
+					Name: Cetus
+					Reason: The sea monster that swallows ships.
+				}
+
+				EmpressOfLight: {
+					Name: Cygnus
+					Reason: Wings of light spread along the Milky Way.
+				}
+
+				LunaticCultist: {
+					Name: Ara
+					Reason: The altar of the cult's sacrifice.
+				}
+
+				MoonLord: {
+					Name: Orion
+					Reason: The giant striding across the night sky.
+				}
+			}
+
+			Kind: {
+				Passive: Passive
+				Active: Active
+				Movement: Movement
+				Ultimate: Ultimate
+			}
+
+			Bosses: {
+				None: —
+				KingSlime: King Slime
+				EyeOfCthulhu: Eye of Cthulhu
+				WorldEvil: Eater of Worlds / Brain of Cthulhu
+				QueenBee: Queen Bee
+				Skeletron: Skeletron
+				Deerclops: Deerclops
+				WallOfFlesh: Wall of Flesh
+				QueenSlime: Queen Slime
+				Twins: The Twins
+				Destroyer: The Destroyer
+				SkeletronPrime: Skeletron Prime
+				AllMechs: All Mechanical Bosses
+				Plantera: Plantera
+				Golem: Golem
+				DukeFishron: Duke Fishron
+				EmpressOfLight: Empress of Light
+				LunaticCultist: Lunatic Cultist
+				MoonLord: Moon Lord
+			}
+
+			Stars: {
+				BarrierI: {
+					DisplayName: Barrier I
+					Description: Auto-casts a weak mana barrier: blocks up to 2 hits, halving each; reforms 40 s after breaking.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Barrier I: raises a mana barrier that blocks up to 2 hits at half damage and reforms 40 s after breaking
+					ShortUpgraded: Barrier I: raises a mana barrier that blocks up to 2 hits at half damage and reforms 40 s after breaking
+					Quote: '''"Block it first, think later."'''
+				}
+
+				Dash: {
+					DisplayName: Dash
+					Description: Unlocks Fran's dash: ramming an enemy deals one heavy hit and bounces you off. Double-tap ←/→ if the Dash key is unbound; otherwise press the key.
+					UpgradeName: Piercing Dash
+					UpgradeDescription: ×1.3 dash momentum, immune to contact damage while dashing, deals contact damage and passes through enemies
+					Short: Dash
+					ShortUpgraded: Piercing Dash
+					Quote: '''"These legs were trained to catch up."'''
+				}
+
+				Venom: {
+					DisplayName: Status Resistance
+					Description: The poison magic hardens into resistance: immune to every Ankh Shield debuff plus Venom, Stoned, Frozen, Webbed, Obstructed, Distorted, Suffocation, Electrified, Ichor, Cursed Inferno, Rabies, Withered and more.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Status Resistance: immune to every Ankh Shield debuff plus venom, stoned, cursed inferno, withered and other torments
+					ShortUpgraded: Status Resistance: immune to every Ankh Shield debuff plus venom, stoned, cursed inferno, withered and other torments
+					Quote: '''"Poison? I've had my fill."'''
+				}
+
+				Regen: {
+					DisplayName: Rapid Self-Repair I
+					Description: Healing ×1.2, Potion Sickness ×0.75 (min 30 s); drinking a potion grants brief rapid regeneration.
+					UpgradeName: Rapid Self-Repair II
+					UpgradeDescription: +2.5 HP/s regen, stronger rapid regeneration, and life drain: 3% of damage dealt heals you (1–4 per hit, 0.5 s cooldown)
+					Short: Self-Repair I: healing ×1.2, Potion Sickness ×0.75 (30 s minimum), and a brief burst of regeneration after drinking
+					ShortUpgraded: Self-Repair II: +2.5 HP/s, stronger regeneration bursts, and 3% of damage dealt returns as life (1–4 per hit, 0.5 s cooldown)
+					Quote: '''"Wounds close. Keep moving."'''
+				}
+
+				Telekinesis: {
+					DisplayName: Telekinesis
+					Description: The sword draws nearby small enemies toward its blade on the way out and back.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Telekinesis: throws and recalls pull nearby small enemies toward the blade
+					ShortUpgraded: Telekinesis: throws and recalls pull nearby small enemies toward the blade
+					Quote: '''"Master, pull them in for me."'''
+				}
+
+				Appraisal: {
+					DisplayName: Appraisal
+					Description: Continuously appraises the nearest enemy (bosses first), never lapsing: the marked enemy takes ×1.1 damage from all sources.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Appraisal: constantly marks the nearest enemy (bosses first); the marked enemy takes ×1.1 damage from every source
+					ShortUpgraded: Appraisal: constantly marks the nearest enemy (bosses first); the marked enemy takes ×1.1 damage from every source
+					Quote: '''"Seen through."'''
+				}
+
+				Flight: {
+					DisplayName: Endless Flight
+					Description: The Empress's gift only empowers flight gear you carry yourself: while not wearing wings, rocket boots never run out of fuel, and balloon/bottle multi-jumps refresh as soon as they are used up, no landing needed. Does nothing if you carry none of these.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Endless Flight: without wings, rocket boots fly indefinitely and balloon/bottle multi-jumps refresh once used up
+					ShortUpgraded: Endless Flight: without wings, rocket boots fly indefinitely and balloon/bottle multi-jumps refresh once used up
+					Quote: '''"The sky is a battlefield too."'''
+				}
+
+				Thunder: {
+					DisplayName: Thunder Magic
+					Description: Heavy hits call down lightning and release chain lightning that jumps between enemies (0.5 s per-target cooldown).
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Thunder Magic: heavy hits call down lightning and release chain lightning that jumps between enemies (0.5 s per target)
+					ShortUpgraded: Thunder Magic: heavy hits call down lightning and release chain lightning that jumps between enemies (0.5 s per target)
+					Quote: '''"Thunder, answer me."'''
+				}
+
+				FullBarrier: {
+					DisplayName: Full Barrier
+					Description: The barrier becomes a Full Barrier: blocks up to 5 hits, halving each; reforms 25 s after breaking.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Full Barrier: the barrier blocks up to 5 hits at half damage each and reforms 25 s after breaking
+					ShortUpgraded: Full Barrier: the barrier blocks up to 5 hits at half damage each and reforms 25 s after breaking
+					Quote: '''"This time, no one behind me gets hurt."'''
+				}
+
+				FormChange: {
+					DisplayName: Form Change
+					Description: Heavy cuts extend the slash arc by 45%, gain +0.4 damage multiplier and shake the screen more strongly.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Form Change: heavy cuts gain 45% more arc reach, +0.4 damage multiplier and stronger screen shake
+					ShortUpgraded: Form Change: heavy cuts gain 45% more arc reach, +0.4 damage multiplier and stronger screen shake
+					Quote: '''"Master, grow!"'''
+				}
+
+				LifeDrain: {
+					DisplayName: Life Drain
+					Description: Merged into Rapid Self-Repair II.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Life Drain (merged into Self-Repair II)
+					ShortUpgraded: Life Drain (merged into Self-Repair II)
+					Quote: '''"Just a little, please."'''
+				}
+
+				MultipleBody: {
+					DisplayName: Multiple Body Creation
+					Description: The finishing heavy cut summons 1 clone sword for a follow-up slash (alternating sides, 10 s cooldown).
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Multiple Body: the heavy finisher summons 1 clone sword that strikes alongside you, at most once every 10 s
+					ShortUpgraded: Multiple Body: the heavy finisher summons 1 clone sword that strikes alongside you, at most once every 10 s
+					Quote: '''"One isn't enough? Then two."'''
+				}
+
+				Awakening: {
+					DisplayName: Awakening: Black Thunder
+					Description: Potential Release becomes Awakening: 10 s, ×1.4 damage, every swing calls black lightning from the sky, chasers; drains life, kills extend it, ends with a Black Thunder Roar and a 3 s afterglow.
+					UpgradeName: Black Thunder Princess
+					UpgradeDescription: 14 s, ×1.5 damage, larger blade, stronger sky lightning, chasers and roar, lower life drain
+					Short: Awakening
+					ShortUpgraded: Black Thunder Princess
+					Quote: '''"The curse of the Black Cats... I'll make it my strength."'''
+				}
+
+				Hardening: {
+					DisplayName: Hardening
+					Description: While awakened: immune to knockback, +10% damage reduction.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Hardening: during Awakening you are fully immune to knockback and gain an extra 10% damage reduction
+					ShortUpgraded: Hardening: during Awakening you are fully immune to knockback and gain an extra 10% damage reduction
+					Quote: '''"I won't fall."'''
+				}
+
+				Blink: {
+					DisplayName: Short-Range Teleport
+					Description: Press {0} to blink up to 420 px toward the cursor and slash nearby foes on landing (6 s cooldown).
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Short-Range Teleport
+					ShortUpgraded: Short-Range Teleport
+					Quote: '''"Over here."'''
+				}
+
+				DivineWrath: {
+					DisplayName: Divine Wrath
+					Description: Heavy hits call down Divine Wrath: a telegraphed black bolt with aftershocks (12 s cooldown).
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Divine Wrath: heavy hits bring a bolt of divine black thunder down on enemies, at most once every 12 s
+					ShortUpgraded: Divine Wrath: heavy hits bring a bolt of divine black thunder down on enemies, at most once every 12 s
+					Quote: '''"Fall, divine judgment."'''
+				}
+
+				HeavenEye: {
+					DisplayName: Heaven's Eye
+					Description: Master gains +3% crit chance; +15% while awakened.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Heaven's Eye: see through every opening for +3% crit chance, rising to +15% during Awakening
+					ShortUpgraded: Heaven's Eye: see through every opening for +3% crit chance, rising to +15% during Awakening
+					Quote: '''"I can see everything."'''
+				}
+
+				KineticBurst: {
+					DisplayName: Enhanced Telekinetic Catapult
+					Description: Every second left-click slash sends out a wave. When the thrown sword explodes at its destination, 3 meteors rise from the blast, charge up and dive onto nearby enemies in succession.
+					Short: Enhanced Catapult: a wave every second slash. Throws explode on arrival and summon 3 meteors to strike nearby enemies
+				}
+
+				Laser: {
+					DisplayName: Charged Laser
+					Description: Holding Master, press the Charged Laser key: Master trembles in your hand as it draws in energy (1 s to charge), then left-click to fire a sword beam about 8 tiles thick that runs past the edge of the screen for 1 s, ignoring tiles. 40 s cooldown; if not fired within 5 s of full charge it is put away with only a 5 s cooldown. Separate key from the ultimate.
+					UpgradeName: —
+					UpgradeDescription: —
+					Short: Charged Laser: charge for 1 s, left-click to fire an 8-tile-thick piercing beam (40 s cd)
+					ShortUpgraded: Charged Laser: charge for 1 s, left-click to fire an 8-tile-thick piercing beam (40 s cd)
+					Quote: '''"Master, lend me your strength. All of it."'''
+				}
+			}
+		}
+
+		StrategyGuide: {
+			Title: ShiFu Tactic Loadout Guide
+			Subtitle: Full loadouts pursue a transformation; mixed loadouts run several first-layer mechanics together
+			SingleModeStatus: Independent left/right tactics active · Previewing legacy {0}-slot setups
+			SingleModeSummary: By default, choose one tactic for each mouse button in the wheel. Both act at the old four-slot full-loadout strength. Enable Allow Skill Combinations to use the setups on this page.
+			CurrentStatus: Current capacity: {0} slots | Viewing: {1}-slot loadouts
+			CloseHint: Click a tab to preview another stage | Right-click inside the guide or click X to close
+			FullLoadoutTitle: Full-loadout value at a glance
+			FullLoadoutSummary: Major transformations: Telekinetic Catapult, Skill Taker, Magic Barrier, Butterfly Resonance, Thunder Chain, Pressurized Quickdraw, and Thor's Hammer | Multiple Body Creation has a gentler full bonus and mixes well
+
+			Tabs: {
+				Slots2: 2 slots
+				Slots3: 3 slots
+				Slots4: 4 slots
+				Current: "{0} · current"
+			}
+
+			Page2: {
+				Structure: Two slots offer two structures: a 2-slot full loadout for its transformation, or 1+1 for two first-layer mechanics. Full-loadout effects are cheapest here.
+
+				Entry1: {
+					Title: Telekinetic x2 | Effortless tracking
+					Body: Mind cores gain persistent tracking and retargeting. This is the safest, least demanding route for stable ranged pressure.
+				}
+
+				Entry2: {
+					Title: Skill Taker x2 | Melee reward
+					Body: ShiFu's blade must hit to launch the wisps. Sustained close combat can eventually raise vulnerability to 1.7x.
+				}
+
+				Entry3: {
+					Title: Barrier x2 | Maximum forgiveness
+					Body: Gain 15% damage reduction and 15 defense, then halve contact damage and add 35 life regeneration for a survival-first style.
+				}
+
+				Entry4: {
+					Title: Butterfly x2 | Active sustain
+					Body: Every swing creates a group of blue butterflies without a hit; blade hits still add more, so recovery no longer needs an initial target.
+				}
+
+				Entry5: {
+					Title: Telekinetic + Taker | Balanced offense
+					Body: Telekinesis pressures at range while Skill Taker amplifies damage after closing in. Both full-loadout transformations are sacrificed for flexibility.
+				}
+
+				Entry6: {
+					Title: Barrier + Butterfly | Two safety nets
+					Body: One layer reduces incoming damage and the other restores life. Neither is extreme, but the combination covers more kinds of danger.
+				}
+			}
+
+			Page3: {
+				Structure: Three slots allow a full 3, a focused 2+1, or a broad 1+1+1. In most situations, 2+1 is the best balance between strength and coverage.
+
+				Entry1: {
+					Title: Skill Taker x3 | Sustained pressure
+					Body: The full loadout reaches the 1.7x ceiling, while two added layers accelerate growth and keep the mark alive longer.
+				}
+
+				Entry2: {
+					Title: Butterfly x3 | Resonance on every swing
+					Body: Each swing starts with a full mote group, and every enemy struck adds another group for active healing and strong crowd value.
+				}
+
+				Entry3: {
+					Title: Taker x2 + Telekinetic | Range switching
+					Body: Skill Taker grows faster while Telekinetic Catapult keeps its ranged sequence. It loses the 1.7x ceiling but does not demand constant proximity.
+				}
+
+				Entry4: {
+					Title: Barrier x2 + Butterfly | Reliable sustain
+					Body: Pair 15% damage reduction and 15 defense with healing motes. You trade Barrier's full bonus for recovery against non-contact damage.
+				}
+
+				Entry5: {
+					Title: Multiple x2 + Quickdraw | Projectile offense
+					Body: Strengthen the fixed phantom formation and lay compressed bursts at 60% of full frequency; non-full burst damage is also reduced to 80%, trading specialization for coverage.
+				}
+
+				Entry6: {
+					Title: Telekinetic + Taker + Barrier | All-range
+					Body: Ranged projectiles, close-range vulnerability, and basic defense all run together. No capstone, but every combat distance has an answer.
+				}
+			}
+
+			Page4: {
+				Structure: With four slots, favor a full 4, a 2+2, or a 2+1+1. A 3+1 is often awkward: it invests three slots in one tactic while losing its defining full-loadout transformation.
+
+				Entry1: {
+					Title: Telekinetic x4 | Tracking fire net
+					Body: All three added cores gain long-range tracking and retargeting, creating the most stable sustained ranged route with minimal input demands.
+				}
+
+				Entry2: {
+					Title: Skill Taker x4 | Melee limit
+					Body: Vulnerability reaches its 1.7x ceiling in about four seconds and lasts longest, but repeated blade hits are required to earn that peak.
+				}
+
+				Entry3: {
+					Title: Barrier x4 | Survival limit
+					Body: Gain 25% damage reduction, 25 defense, halved contact damage, and 35 life regeneration by trading away ranged tactic support.
+				}
+
+				Entry4: {
+					Title: Quickdraw x4 | Endless blade disc
+					Body: The four-cut chain becomes a continuous blade disc. Hold left-click to spin and leave triple-duration compression vortices along the true blade path; release to coast to a stop.
+				}
+
+				Entry5: {
+					Title: Taker x2 + Telekinetic + Butterfly | General offense
+					Body: Faster vulnerability, ranged projectiles, and healing run together. It loses the 1.7x cap but minimizes ordinary combat downtime.
+				}
+
+				Entry6: {
+					Title: Barrier x2 + Butterfly x2 | Stable survival
+					Body: Moderate mitigation combines with extra motes, covering sustained damage and team recovery without relying on Barrier's contact capstone.
+				}
+
+				Entry7: {
+					Title: Multiple x2 + Quickdraw x2 | Dual projectiles
+					Body: Phantom damage and Quickdraw stacks improve together, but non-full Quickdraw still has 60% frequency and 80% stage damage. This is dual coverage, not blade-disc specialization.
+				}
+
+				Entry8: {
+					Title: Telekinetic + Taker + Barrier + Butterfly | Universal
+					Body: Four first-layer mechanics cover range, melee amplification, mitigation, and healing. It is the broadest setup, but has no specialization peak.
+				}
+			}
+		}
+
+		MainMenu.DisplayName: Fran · Reincarnated as a Sword
+
+		BossProgress: {
+			Title: Vanilla Boss Progress Adjuster
+			Defeated: defeated
+			Undefeated: not defeated
+			EntryHint: "{0} — {1}; click to toggle"
+
+			Buttons: {
+				PreHardmode: Pre-HM
+				Hardmode: Hardmode
+				All: All
+				Invert: Invert
+			}
+
+			ButtonHints: {
+				PreHardmode: Set or clear every pre-Hardmode vanilla boss flag
+				Hardmode: Set or clear every Hardmode vanilla boss flag
+				All: Set or clear all vanilla boss flags
+				Invert: Invert every unique vanilla boss flag
+			}
+
+			Names: {
+				KingSlime: King Slime
+				EyeOfCthulhu: Eye of Cthulhu
+				EaterOfWorlds: Eater of Worlds
+				BrainOfCthulhu: Brain of Cthulhu
+				QueenBee: Queen Bee
+				Skeletron: Skeletron
+				Deerclops: Deerclops
+				WallOfFlesh: Wall of Flesh
+				QueenSlime: Queen Slime
+				Destroyer: The Destroyer
+				Twins: The Twins
+				SkeletronPrime: Skeletron Prime
+				Plantera: Plantera
+				Golem: Golem
+				DukeFishron: Duke Fishron
+				EmpressOfLight: Empress of Light
+				LunaticCultist: Lunatic Cultist
+				MoonLord: Moon Lord
+			}
+		}
+
+		Notices: {
+			ShiFuArrivalPickup: Approach to pick up ShiFu
+			IntroTitle: "[Fran Mode activated]"
+			IntroCombat: Hold left click to alternate light and heavy slashes. After the Wall of Flesh, every second slash sends out a wave.
+			IntroSkills: Right click to launch. Left click in flight to recall into a heavy sweep.
+			IntroEvolution: Participate in a boss victory to absorb its unique magic stone; press J to shape ShiFu, Fran, and their long-term resonance in the Corridor
+			IntroDash: When Fran Dash is bound, only that key triggers it; when unbound, double-tap left/right instead; equipped dashes take priority
+			IntroPotential: In Hardmode, hold ShiFu and press {0} for Potential Release.
+		}
+
+		Abilities: {
+			Dash: {
+				Bound: "[Dash] Press {0} for a powerful dash (only works while no dash accessory is equipped)"
+				Unbound: "[Dash] Double-tap Left or Right for a powerful dash (only works while no dash accessory is equipped)"
+			}
+
+			Flight: {
+				Locked: "[Flight] Enter Hardmode to unlock flight"
+				WingsEquipped: "[Flight] Wings equipped; telekinetic flight is disabled by default"
+				Enabled: "[Flight] Automatic flight is enabled (only works in Hardmode while no wings are equipped)"
+			}
+		}
+
+		Evolution: {
+			Title: Magic-Stone Corridor — Self Evolution
+			OpenHint: Open the Magic-Stone Corridor (default J)
+			Tooltip: "[Magic-Stone Growth] Press the Corridor key to open it"
+			PointSummary: Available {0}   Invested {1}   Total {2}   Current stage cap {3}
+			Overview: Points are derived automatically from the current world's boss progress. Three constellations extend upward, down-left, and down-right from the central core; hover a star to inspect it.
+			MagicStoneAcquired: Magic-stone imprint acquired — Self Evolution Points +{0}
+			NodeUnlocked: Self Evolution: {0}
+			ResetFree: ✦ Click to respec for free ✦
+			ResetEmpty: No evolution points invested
+			ResetLocked: Cannot respec during combat
+
+			Branches: {
+				ShiFu: ShiFu — Self Evolution
+				Fran: Fran — Black Cat Evolution
+				Bond: ShiFu and Fran — Resonance
+			}
+
+			Status: {
+				None: Click to absorb this evolution (unavailable during bosses or the ultimate)
+				Active: Absorbed and active
+				AlreadyUnlocked: Already absorbed
+				MissingPrerequisite: Absorb the preceding evolution first
+				StageLocked: Requires character growth stage {0}
+				NotEnoughPoints: Not enough Self Evolution Points; challenge a new boss
+				InCombat: The corridor cannot be adjusted during a boss, the ultimate, or death
+				InvalidNode: Invalid evolution node
+			}
+
+			Nodes: {
+				EdgeCalibration: {
+					DisplayName: Edge Calibration
+					Description: ShiFu's direct blade reach and hit range increase by 6%; tactical projectiles are unaffected.
+				}
+
+				ComboCalculation: {
+					DisplayName: Combo Calculation
+					Description: Landing the base sword stages in order empowers the next direct blade hit by 3%, 6%, then 9%; interruption resets it.
+				}
+
+				MagicStoneAnalysis: {
+					DisplayName: Magic-Stone Analysis
+					Description: Land all four base sword stages on the same boss within 6 seconds to analyze it for 8 seconds; direct blade hits gain 12 armor penetration.
+				}
+
+				SelfEvolution: {
+					DisplayName: Self Evolution
+					Description: Completing four direct blade hits stores one Evolution Echo; the next opening cut adds a close-range sword echo for 50% damage that cannot trigger an imprint.
+				}
+
+				CatStep: {
+					DisplayName: Cat Step
+					Description: Fran's dash cooldown falls from 50 to 42 ticks; the base combo timeout pauses while dashing.
+				}
+
+				AerialHunt: {
+					DisplayName: Aerial Hunt
+					Description: The manual dash supports eight directions, preferring movement input and then the cursor; double-tap dashes remain horizontal.
+				}
+
+				HuntingTempo: {
+					DisplayName: Hunting Tempo
+					Description: Touching an enemy during a dash stores one Hunter Tempo, shortening ShiFu's next direct swing by 12%.
+				}
+
+				EvolvedFootwork: {
+					DisplayName: Evolved Footwork
+					Description: Dashing into a new target refunds 60% of the remaining cooldown; the same enemy can trigger this only once per 180 ticks.
+				}
+
+				MindSync: {
+					DisplayName: Mind Sync
+					Description: The base four-part combo timeout increases from 70 to 105 ticks.
+				}
+
+				SharedRhythm: {
+					DisplayName: Shared Rhythm
+					Description: Reaching the fourth base sword stage in sequence shortens that swing's duration by 12%.
+				}
+
+				ResonantPull: {
+					DisplayName: Resonant Pull
+					Description: ShiFu's direct blade hits tug ordinary enemies toward the edge; bosses and fully knockback-immune enemies are unaffected.
+				}
+
+				OneAsSword: {
+					DisplayName: One as Sword
+					Description: Complete four direct blade hits without taking damage to gain 10% base swing speed and reach for 5 seconds; taking damage ends it.
+				}
+
+				ArcaneCirculation: {
+					DisplayName: Arcane Circulation
+					Description: Carrying ShiFu reduces mana costs by 8%; ShiFu's direct blade reach gains another 4% beyond Edge Calibration.
+				}
+
+				DeeperAnalysis: {
+					DisplayName: Deeper Analysis
+					Description: Direct blade hits against an analyzed boss gain 18 rather than 12 armor penetration; Evolution Echo damage rises from 50% to 70%.
+				}
+
+				SwordSaintReasoning: {
+					DisplayName: Sword-Saint Reasoning
+					Description: ShiFu's direct blade damage rises by 6%; Combo Calculation increases from 3%/6%/9% to 4%/8%/12%.
+				}
+
+				FelineReflex: {
+					DisplayName: Feline Reflex
+					Description: Fran's dash cooldown falls from 42 to 38 ticks; carrying ShiFu also grants 5% movement speed.
+				}
+
+				SkyHunter: {
+					DisplayName: Sky Hunter
+					Description: Fran's manual dash speed rises by 10%, improving eight-direction aerial pursuit and escape.
+				}
+
+				PredatorSight: {
+					DisplayName: Predator Sight
+					Description: Dash contact damage rises from 120% to 140% of the current skill base damage.
+				}
+
+				PhantomStep: {
+					DisplayName: Phantom Step
+					Description: Every manual dash gains 4 additional ticks of collision-damage immunity for safer passes through enemies.
+				}
+
+				BlackCatAwakening: {
+					DisplayName: Black Cat Awakening
+					Description: Dash cooldown becomes 34 ticks, total speed bonus reaches 15%, and contact damage reaches 150%; Evolved Footwork refunds 75% cooldown and Hunter Tempo shortens the next cut by 18%.
+				}
+
+				SharedMana: {
+					DisplayName: Shared Mana
+					Description: Carrying ShiFu grants 20 maximum mana.
+				}
+
+				SharedVision: {
+					DisplayName: Shared Vision
+					Description: The base four-part combo timeout increases from 105 to 125 ticks.
+				}
+
+				HarmonicGuard: {
+					DisplayName: Harmonic Guard
+					Description: Carrying ShiFu grants 3 defense and 2% damage reduction.
+				}
+
+				SoulBridge: {
+					DisplayName: Soul Bridge
+					Description: Resonant Pull becomes 40% stronger against ordinary enemies.
+				}
+
+				SynchronizedVolley: {
+					DisplayName: Synchronized Volley
+					Description: Carrying ShiFu grants 6% magic damage, strengthening ShiFu's tactical spells and projectiles.
+				}
+
+				LimitResonance: {
+					DisplayName: Limit Resonance
+					Description: The Black Tiger ultimate's passive charge rate increases by 20%.
+				}
+
+				MutualGrowth: {
+					DisplayName: Mutual Growth
+					Description: One as Sword's speed and reach bonus rises from 10% to 12%, and its duration increases from 5 to 7 seconds.
+				}
+
+				EternalContract: {
+					DisplayName: Eternal Contract
+					Description: Carrying ShiFu grants 5% all damage, 20 additional maximum mana, and 3 defense.
+				}
+			}
+		}
+
+		Configs: {
+			FranServerConfig: {
+				DisplayName: Fran Tactic Settings
+
+				AllowSkillCombinations: {
+					Label: Allow Skill Combinations
+					Tooltip: Off by default. Each mouse button equips one separate tactic with the old four-slot full-loadout effect. Turn this on to use the original shared wheel with stacking and mixing, up to four slots based on world progression.
+				}
+			}
+
+			FranClientConfig: {
+				DisplayName: Fran Client Settings
+
+				EnablePlayerTextureReplacement: {
+					Label: "[i:FamiliarShirt] Enable Fran player textures"
+					Tooltip: Enabled by default. Carry ShiFu in your inventory to display Fran's appearance automatically. Disable this to show your own armor or vanity without changing ShiFu's combat abilities. The three craftable Fran vanity pieces can always be worn independently.
+				}
+
+				EnableFranVoice: {
+					Label: "[i:Megaphone] Enable Fran voice"
+					Tooltip: Off by default. Reads the local FranVoice folder in the tModLoader save directory. Normal game sounds are retained when clips are missing.
+				}
+
+				EnableCustomMainMenu: {
+					Label: Enable custom main menu interface
+					Tooltip: ""
+				}
+
+				EnableCustomFont: {
+					Label: "[i:Book] Enable custom font"
+					Tooltip: Disabled by default. Enable this to use Fran's custom font replacement.
+				}
+
+				EnableModIconFlicker: {
+					Label: "[i:FallenStar] Enable mod icon shimmer"
+					Tooltip: Enabled by default. Disable this to keep Fran's icon completely static in the Mods list.
+				}
+
+				EnableVideoPlayback: {
+					Label: "[i:MusicBox] Enable story video playback"
+					Tooltip: Disabled by default.
+				}
+
+				AlwaysFloatShiFu: {
+					Label: "[i:MagicMirror] ShiFu always floats"
+					Tooltip: Disabled by default. When enabled, ShiFu floats behind the player even while another item is held.
+				}
+
+				CarryShiFuOnBack: {
+					Label: "[i:Katana] Carry ShiFu on back"
+					Tooltip: Enabled by default. When ShiFu is held and idle, it rests diagonally on the player's back.
+				}
+
+				HideUltimateGauge: {
+					Label: "[i:InvisibilityPotion] Hide Potential Release gauge"
+					Tooltip: The ultimate gauge is shown at the top center by default. Enable this only if you want to hide it.
+				}
+
+				AllowUltimateGaugeDragging: {
+					Label: "[i:Toolbox] Allow ultimate gauge dragging"
+					Tooltip: Disabled by default. When enabled, drag the gauge with the left mouse button, including with the inventory open or during autopause; its position is saved with the character.
+				}
+			}
+		}
+
+		Stages: {
+			Current: Current growth: {0}
+			Next: Next growth ({0}): {1}
+
+			Stage1: {
+				Unlock: Available from the beginning
+				Summary: Stage I — Meeting and formation: four-part melee, Telekinetic Catapult, Skill Taker, and Magic Barrier
+			}
+
+			Stage2: {
+				Unlock: Unlocks after defeating Skeletron
+				Summary: Stage II — Floating Island and resonance: Multiple Body Creation and Butterfly Resonance unlock
+			}
+
+			Stage3: {
+				Unlock: Unlocks after entering Hardmode
+				Summary: Stage III — Seedrun civil war: Thunder Chain unlocks
+			}
+
+			Stage4: {
+				Unlock: Unlocks after defeating all three mechanical bosses
+				Summary: Stage IV — Road to Black Heavenly Tiger: Pressurized Quickdraw and Thor's Hammer unlock
+			}
+		}
+
+		Skills: {
+			TelekineticCatapult: {
+				DisplayName: Telekinetic Catapult
+				UnlockCondition: Unlocked by default
+				Description: ShiFu's four-part sword combo always remains intact. The current world stage rearranges homing cores, fold blades, and falling planets around those same four cuts; cores gain a brighter form in Hardmode
+				FirstLayer: One layer: uses the current four-cut projectile sequence; cores always home and fire in a tight spread without a full loadout
+				AdditionalLayer: Stack: adds one pressure core per layer
+				FullLoadout: Full: cores gain a wide spread, forming a dense homing formation
+
+				CurrentState: {
+					Stage0: One layer: 1 core | 2 delayed core | 3 twin cores | 4 heavy core
+					Stage1: One layer: 1 core | 2 blade | 3 twin cores + blade | 4 twin blades
+					Stage2: One layer: 1 empowered core | 2 core + blade | 3 three cores | 4 heavy core
+					Stage3: One layer: 1 twin cores | 2 core + blade | 3 four cores | 4 core + blade
+					Stage4: One layer: 1 twin cores | 2 core + blade | 3 four cores | 4 core; every second four-cut cycle adds a planetary strike
+				}
+			}
+
+			SkillTaker: {
+				DisplayName: Skill Taker
+				UnlockCondition: Unlocked by default
+				Description: Sword hits apply a theft mark. Sustained attacks gradually increase the target's vulnerability and steal its contact damage. Stolen damage is added to ShiFu's damage, capped at 50% of its current damage for 5 seconds. Each enemy hit releases two wisps, up to twenty per swing. Wisps seek the nearest enemy in range; continued hits refresh the mark and stolen damage
+				FirstLayer: One layer: sustained attacks raise vulnerability up to 1.18x
+				AdditionalLayer: Stack: vulnerability rises faster and the mark lasts longer
+				FullLoadout: Full: maximum vulnerability increases to 1.42x
+			}
+
+			MagicBarrier: {
+				DisplayName: Magic Barrier
+				UnlockCondition: Unlock by defeating the Eye of Cthulhu
+				Description:
+					'''
+					The first layer grants 10% damage reduction and 10 defense;
+					each additional layer grants 5% damage reduction and 5 defense. These bonuses persist while broken.
+					While the barrier is present, total defense is doubled.
+					Starts with 5 durability; each additional layer adds 1 maximum durability.
+					Taking damage from contact, projectiles, traps, or other normal hits spends 1 durability and retaliates.
+					Normal hit immunity applies, with protection against instant repeated durability loss.
+					After 3 seconds without taking damage, restore 1 durability every 1.5 seconds;
+					taking damage restarts the wait. A broken barrier rebuilds after 2.5 seconds.
+					With a full loadout and an active barrier, contact damage is halved and life regeneration increases by 35.
+					'''
+				FirstLayer: One layer: 10% damage reduction, 10 defense, and 5 durability; doubles total defense while active
+				AdditionalLayer: Stack: adds 5% damage reduction, 5 defense, and 1 maximum durability per layer
+				FullLoadout: Full: while the barrier is active, contact damage is halved and life regeneration increases by 35
+			}
+
+			MultipleBodyCreation: {
+				DisplayName: Multiple Body Creation
+				UnlockCondition: Unlock by defeating Skeletron
+				Description: The four swings summon 4, 2, 4, and 6 ShiFu phantoms from blue portals. They preserve the initial cursor direction, acquire enemies within 20 degrees before launch, and use limited homing. Hits unfold a blue matrix. Each swing has equal total phantom damage; stacks increase damage only
+				FirstLayer: One layer: swings summon 4 / 2 / 4 / 6 phantoms
+				AdditionalLayer: Stack: increases phantom damage, never count
+				FullLoadout: Full: phantoms dash faster
+			}
+
+			BlueResonance: {
+				DisplayName: Butterfly Resonance
+				UnlockCondition: Unlock by defeating the Wall of Flesh
+				Description: Sword hits burst bright blue resonance butterflies. They seek and heal injured players; when everyone is healthy they instead seek enemies and deal damage
+				FirstLayer: One layer: hits release blue butterflies that heal or damage
+				AdditionalLayer: Stack: adds one blue butterfly per layer
+				FullLoadout: Full: every swing releases blue butterflies without needing to hit an enemy
+			}
+
+			ThunderChain: {
+				DisplayName: Thunder Chain
+				UnlockCondition: Unlock by defeating any mechanical boss
+				Description: The first cut places a circuit; the next three call lightning. Each bolt marks a different enemy, with spare bolts landing in nearby empty space. Each impact causes an area explosion that hits each enemy only once. The fourth cut calls more bolts. After Golem, complete all four circuit stages to summon one hammer directly above the circuit center. It charges for 25 ticks, then drops straight down
+				FirstLayer: One layer: swings call a lightning chain and tracked strikes
+				AdditionalLayer: Stack: adds supporting lightning and tracked targets
+				FullLoadout: Full: replaces its lightning with wider branching strikes and increases damage
+			}
+
+			PressurizedQuickdraw: {
+				DisplayName: Pressurized Quickdraw
+				UnlockCondition: Unlock by defeating Plantera
+				Description: The four-cut chain leaves compression bursts along each arc. A full loadout replaces the chain with a continuous blade disc that spins while left-click is held and coasts to a stop when released
+				FirstLayer: One layer: sword arcs ignite compressed air
+				AdditionalLayer: Stack: raises compressed-burst damage
+				FullLoadout: Full: continuously swings the greatsword, greatly extends compression bursts, and heals on enemy kills
+			}
+
+			ThorsHammer: {
+				DisplayName: Thor's Hammer
+				UnlockCondition: Unlock by defeating Golem
+				Description: After two complete four-cut rounds, a seal appears at a random position overhead as the hammer fades in and spins. On release, it targets the attackable enemy nearest the cursor, prioritizing attackable bosses, then flies out of the seal and erupts in outward blue lightning on impact. Without a valid enemy in view, it strikes the cursor position captured on release. A full loadout of Thor's Hammer needs only one round. Hammer damage doubles during rain
+				FirstLayer: One layer: two complete four-cut rounds summon Thor's Hammer
+				AdditionalLayer: Stack: raises Thor's Hammer damage
+				FullLoadout: Full: shortens the hammer interval
+			}
+		}
+
+		Projectiles: {
+			FranKineticBurst.DisplayName: Enhanced Telekinetic Catapult
+			FlightEdge.DisplayName: ShiFu · Elemental Edge
+			ShiFuFlight.DisplayName: ShiFu · Flying blade
+			FranSpinningDisc.DisplayName: Spinning Disc
+			AirDrawSlashProjectile.DisplayName: Air Draw Slash Projectile
+			FloatingSwordArrayProjectile.DisplayName: Floating Sword Array Projectile
+			FloatingSwordLaser.DisplayName: Floating Sword Laser
+			FloatingShiFuVisual.DisplayName: Floating ShiFu Visual
+			FranBurst.DisplayName: Fran Burst
+			FranDashTrail.DisplayName: Fran Dash Trail
+			HeldShiFuVisual.DisplayName: Held ShiFu Visual
+			LightningSpearProjectile.DisplayName: Lightning Spear Projectile
+			MagicBarrierProjectile.DisplayName: Magic Barrier Projectile
+			ShipCutterProjectile.DisplayName: Ship Cutter Projectile
+			SkillTakerPhantom.DisplayName: Skill Taker Phantom
+			SkillTakerSoul.DisplayName: Skill Taker Soul
+			FranLightningStrikeVisual.DisplayName: Fractured Lightning
+			FranUltimateController.DisplayName: Black Heavenly Tiger Execution
+			FranUltimateReadySigil.DisplayName: Ultimate Ready Sigil
+			FranUltimateExecutionSeal.DisplayName: Ultimate Execution Seal
+			FranUltimateStrikeBeat.DisplayName: Ultimate Strike Beat
+			FranUltimateSpectatorBlade.DisplayName: Ultimate Spectator Blade
+			ShiFuSlashWave.DisplayName: ShiFu Slash Wave
+			ShiFuSwing.DisplayName: ShiFu Swing
+			TelekineticCannonProjectile.DisplayName: Telekinetic Cannon Projectile
+			ThorsHammerBolt.DisplayName: Thors Hammer Bolt
+			ThorsHammerMarker.DisplayName: Thors Hammer Marker
+			FlameFangAuraVisual.DisplayName: Flame Fang Aura Visual
+			ShiFuPiercingWave.DisplayName: ShiFu Piercing Wave
+			ShiFuCrescentWave.DisplayName: ShiFu Crescent Wave
+			ShiFuCompressionWave.DisplayName: ShiFu Compression Wave
+			ShiFuStarlightMass.DisplayName: ShiFu Starlight Mass
+			FranDeathVisual.DisplayName: Fran Death Visual
+			ShiFuResonanceEcho.DisplayName: ShiFu Resonance Echo
+			FranHeartSeekerProjectile.DisplayName: Fran Heart Seeker Projectile
+			ShiFuSwingRebuild.DisplayName: ShiFu Swing Rebuild
+			FranWindField.DisplayName: Fran Wind Field
+			FranTelekineticReturnBlade.DisplayName: Fran Telekinetic Return Blade
+			FranSkillSealDetonation.DisplayName: Fran Skill Seal Detonation
+			FranReplaySlash.DisplayName: Fran Replay Slash
+			FranLightningBranches.DisplayName: Fran Lightning Branches
+			FranHammerBeacon.DisplayName: Fran Hammer Beacon
+			FranFireScar.DisplayName: Fran Fire Scar
+			FranCompressedCut.DisplayName: Fran Compressed Cut
+			FranBlueResonanceEcho.DisplayName: Fran Butterfly Resonance Echo
+			FranBarrierCounterCut.DisplayName: Fran Barrier Counter Cut
+			FranAutoBarrierProjectile.DisplayName: Fran Auto Barrier Projectile
+			FranCompressionNode.DisplayName: Fran Compression Node
+			FranQuickdrawDiscHoldout.DisplayName: Pressurized Quickdraw Disc
+			FranRicochetLightning.DisplayName: Fran Ricochet Lightning
+			Telekinetic_CondensedMindCore.DisplayName: Telekinetic Condensed Mind Core
+			FranSkillTakerWisp.DisplayName: Skill Taker Wisp
+			FranShiFuPhantomBlade.DisplayName: ShiFu Phantom Blade
+			FranThunderDropVisual.DisplayName: Descending Thunder
+			FranPressurizedTerraWave.DisplayName: Pressurized Terra Wave
+			FranThorsHammerDrop.DisplayName: Thor's Hammer Drop
+			FranCompressionAirburst.DisplayName: Fran Compression Airburst
+			FranSpectatorPetalProjectile.DisplayName: Fran Spectator Petal Projectile
+			FranSpectatorRibbonProjectile.DisplayName: Fran Spectator Ribbon Projectile
+			FranTelekineticLineStrike.DisplayName: Fran Telekinetic Line Strike
+			FranEvolutionEchoSlash.DisplayName: Fran Evolution Echo Slash
+			FranEvolutionUnlockSigil.DisplayName: Fran Evolution Unlock Sigil
+			FranMagicStoneAbsorptionVfx.DisplayName: Fran Magic Stone Absorption Vfx
+			FranThunderGroundArcVisual.DisplayName: Fran Thunder Ground Arc Visual
+			FranUltimateBlackRiftLaser.DisplayName: Fran Ultimate Black Rift Laser
+			FranUltimateDashLaunch.DisplayName: Fran Ultimate Dash Launch
+			FranUltimateSlashResidue.DisplayName: Fran Ultimate Slash Residue
+			FranUltimateTargetField.DisplayName: Fran Ultimate Target Field
+			Telekinetic_GravityStarfall.DisplayName: Telekinetic Gravity Starfall
+			Telekinetic_GravityStarfallExplosion.DisplayName: Telekinetic Gravity Starfall Explosion
+			FranTelekineticFlightVisual.DisplayName: Telekinetic Flight Visual
+			FranTacticalEjecta.DisplayName: Fran Tactical Ejecta
+			Telekinetic_Flash.DisplayName: Telekinetic Flash
+			FranBlackTigerImpactVisual.DisplayName: Fran Black Tiger Impact Visual
+			FranThunderCircuitFinisher.DisplayName: Fran Thunder Circuit Finisher
+			FranThunderCircuitLink.DisplayName: Fran Thunder Circuit Link
+			FranThunderCircuitNode.DisplayName: Fran Thunder Circuit Node
+			FranThunderStrikeProjectile.DisplayName: Fran Thunder Strike Projectile
+			Telekinetic_DestructiveWave.DisplayName: Telekinetic Destructive Wave
+			FranFlatLightningVisual.DisplayName: Fran Flat Lightning Visual
+			ShiFuArrivalProjectile.DisplayName: ShiFu's Descent
+			FranCoreTerraImpact.DisplayName: Fran Core Terra Impact
+			FranCoreTerraSlash.DisplayName: Fran Core Terra Slash
+			FranCoreTerraSlashCreator.DisplayName: Fran Core Terra Slash Creator
+			FranCoreImpactBurst.DisplayName: Fran Core Impact Burst
+			FranThunderImpactExplosion.DisplayName: Fran Thunder Impact Explosion
+			FranThunderBudgetStrike.DisplayName: Fran Thunder Budget Strike
+			FranCompanion.DisplayName: Fran Companion
+			FranPhantomMatrixImpact.DisplayName: Phantom Matrix Impact
+			FranSingularityShard.DisplayName: Fran Singularity Shard
+			FranSingularitySmoke.DisplayName: Fran Singularity Smoke
+			FranSingularityUltimate.DisplayName: Fran Singularity Ultimate
+			SustainedBlackHole.DisplayName: Sustained Black Hole
+			FranVigilMeteor.DisplayName: Fran Vigil Meteor
+			FranVigilSwing.DisplayName: Fran Vigil Swing
+			FranVigilWave.DisplayName: Fran Vigil Wave
+			FranOrbitingDiscBlade.DisplayName: Fran Orbiting Disc Blade
+			Telekinetic_EmissionWave.DisplayName: Telekinetic_ Emission Wave
+			FranAwakeningAura.DisplayName: Fran Awakening Aura
+			FranAwakeningSkyStrike.DisplayName: Fran Awakening Sky Strike
+			FranBlackRoar.DisplayName: Fran Black Roar
+			FranBlackThunderChaser.DisplayName: Fran Black Thunder Chaser
+			FranChargedLaser.DisplayName: Fran Charged Laser
+			FranDivineWrathStrike.DisplayName: Fran Divine Wrath Strike
+			FranStarBarrier.DisplayName: Fran Star Barrier
+			FranStarBlinkSlash.DisplayName: Fran Star Blink Slash
+			FranStarCloneSword.DisplayName: Fran Star Clone Sword
+			FranStarDashFx.DisplayName: Fran Star Dash Fx
+			FranStarDashImpact.DisplayName: Fran Star Dash Impact
+			FranStarTelekineticCut.DisplayName: Fran Star Telekinetic Cut
+			FranStarThunderStrike.DisplayName: Fran Star Thunder Strike
+		}
+	}
+}

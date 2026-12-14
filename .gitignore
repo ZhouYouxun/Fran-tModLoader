@@ -176,6 +176,7 @@
 !/Core/Graphics/FranBarrierRenderer.cs
 !/Core/Graphics/FranBladeTrailRenderer.cs
 !/Core/Graphics/FranCelMesh.cs
+!/Core/Graphics/FranHitArc.cs
 !/Core/Graphics/FranDiscVisuals.cs
 !/Core/Graphics/FranFissionArc.cs
 !/Core/Graphics/FranLightningStrikeGeometry.cs

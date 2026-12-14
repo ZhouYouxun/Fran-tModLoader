@@ -338,62 +338,21 @@ internal static class FranStarVfx
     }
 
     // 小树杈只管好看。伤害已经算过了，别再收一遍钱。
-    internal static void iHateAI_HitLightning(Vector2 p, float age, ImpactThunder kind, int seed)
+    internal static void iHateAI_HitLightning(FranHitArc arc, float age, ImpactThunder kind)
     {
-        if (kind == ImpactThunder.None) return;
-        bool lang = kind == ImpactThunder.Wave;
-        bool heavy = kind == ImpactThunder.Heavy;
-        float ming = lang ? 7f : 10f;
-        float a1 = iHateAI_Sat(1f - age / ming);
-        if (a1 <= 0) return;
-        int flicker = seed + (int)(age * .5f) * 41;
-        if (lang)
-        {
-            for (int i = -1; i <= 1; i++) {
-                Vector2 tip = p + new Vector2(i * 46, i == 0 ? -156 : -77 - iHateAI_Noise(seed+i)*42);
-                iHateAI_ThunderBoltLine(tip, p, 7, 11, flicker+i*19, i == 0 ? 7 : 4, a1);
-            }
-            iHateAI_Flash4(p, 34*a1, Snow*a1, .29f);
-            return;
-        }
-        float gao = heavy ? 552 : 384;
-        float kuan = (heavy ? 29 : 20) * (.6f + .4f * a1);
-        Vector2 top = p - new Vector2((iHateAI_Noise(seed)-.5f)*150, gao);
-        Span<Vector2> trunk = stackalloc Vector2[20];
-        int n = iHateAI_Zig(trunk, top, p, 17, heavy ? 48 : 33, flicker);
-        for (int i = 3; i < n - 2; i += 2) {
-            float bian = i % 4 == 1 ? 1 : -1;
-            Vector2 fork = trunk[i] + new Vector2(bian * (60 + iHateAI_Noise(seed+i)*90), 55 + iHateAI_Noise(seed-i)*78);
-            iHateAI_ThunderBoltLine(trunk[i], fork, 7, 17, flicker+i, kuan*.32f, a1*.87f);
-            if (heavy)
-                iHateAI_ThunderBoltLine(fork, fork + new Vector2(bian*32,52), 5, 10, flicker-i, 3, a1);
-        }
-        iHateAI_Strip(trunk[..n],kuan*2.6f,new Color(74,87,255,0)*(.36f*a1),.6f);
-        iHateAI_ThunderBolt(trunk[..n],kuan,a1);
-        float banjing = (heavy ? 141 : 105)*(1 - .82f*a1*a1);
-        for (int side = -1; side <= 1; side+=2) {
-            iHateAI_ThunderBoltLine(p, p+new Vector2(side*banjing,-9),7,13,seed+side,7,a1);
-            iHateAI_Arc(p,banjing,banjing*.24f,0,side*MathHelper.PiOver2,MathHelper.Pi,6*a1,FranStarPalette.ThunderPale*a1);
-        }
-        iHateAI_Flash4(p, (heavy ? 126 : 92)*a1, Snow*a1, -.14f, 8*a1);
+        if (arc == null) return;
+        bool wave = kind == ImpactThunder.Wave;
+        float a = iHateAI_Sat(1 - age / (wave ? 7f : 10f));
+        if (a <= 0) return;
+        arc.iHateAI_Draw(a);
+        if (wave) iHateAI_Flash4(arc.Point, 34*a, Snow*a, .29f);
+        else iHateAI_Flash4(arc.Point, (kind == ImpactThunder.Heavy ? 126 : 92)*a, Snow*a, -.14f, 8*a);
     }
 
-    // ---------- 雷鸣魔术 I ----------
-    internal static void iHateAI_ThunderStrike(Vector2 dest, float age, int seed)
+    internal static void iHateAI_ThunderStrike(FranHitArc arc, float age)
     {
-        float grow = iHateAI_EaseOut(age / 4f);
-        float a1 = iHateAI_Sat((12f - age) / 6f);
-        Vector2 top = dest - new Vector2((iHateAI_Noise(seed) - .5f) * 30f, 112f);
-        Span<Vector2> pts = stackalloc Vector2[8];
-        int n = iHateAI_Zig(pts, top, Vector2.Lerp(top, dest, grow), 6, 13f, seed);
-        iHateAI_ThunderBolt(pts[..n], 9f, a1);
-        if (age >= 3f)
-        {
-            Span<Vector2> br = stackalloc Vector2[5];
-            Vector2 from = pts[Math.Min(3, n - 1)];
-            int m = iHateAI_Zig(br, from, from + new Vector2(iHateAI_Noise(seed + 9) > .5f ? 34f : -34f, 30f), 4, 6f, seed + 5);
-            iHateAI_ThunderBolt(br[..m], 4.5f, a1 * .8f);
-        }
+        Vector2 dest = arc.Point;
+        arc.iHateAI_Draw(iHateAI_Sat((12f-age)/6f), true);
         if (age >= 4f && age < 11f)
         {
             float f = 1f - (age - 4f) / 7f;

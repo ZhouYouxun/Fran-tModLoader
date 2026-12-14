@@ -144,6 +144,7 @@ public sealed class FranStarBlinkSlash : FranStarCutBase
 /// <summary>雷鸣魔术 I：一道短青白雷，只直击预先标记的目标（约 5% X）。</summary>
 public sealed class FranStarThunderStrike : ModProjectile, IFranStarProjectile
 {
+    private FranHitArc arc;
     public override string Texture => $"Terraria/Images/Projectile_{ProjectileID.None}";
     private int TargetIndex => (int)Projectile.ai[0];
     private float Age => Projectile.localAI[0];
@@ -182,7 +183,8 @@ public sealed class FranStarThunderStrike : ModProjectile, IFranStarProjectile
     }
     public override bool PreDraw(ref Color lightColor)
     {
-        FranStarVfx.iHateAI_ThunderStrike(Projectile.Center, Age, Projectile.identity * 31 + 7);
+        arc ??= new FranHitArc(Projectile.Center, ImpactThunder.Wave, Projectile.identity * 31 + 7, true);
+        FranStarVfx.iHateAI_ThunderStrike(arc, Age);
         FranCelMesh.iHateAI_Flush(true);
         return false;
     }

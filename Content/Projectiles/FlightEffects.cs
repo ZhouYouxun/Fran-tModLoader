@@ -31,7 +31,7 @@ internal static class FlightSounds
 
 public sealed class FlightEffects : ModSystem
 {
-    private readonly record struct Flash(Vector2 Point, Vector2 Axis, float Size, int Element, bool Gold, ImpactThunder Thunder, ulong Tick);
+    private readonly record struct Flash(Vector2 Point, Vector2 Axis, float Size, int Element, bool Gold, ImpactThunder Thunder, FranHitArc Arc, ulong Tick);
     private static readonly List<Flash> Flashes = new(32);
     public override bool IsLoadingEnabled(Mod mod) => !Main.dedServ;
     public override void Load() => On_Main.DrawProjectiles += iHateAI_Draw;
@@ -45,7 +45,10 @@ public sealed class FlightEffects : ModSystem
     {
         if (Main.dedServ) return;
         if (Flashes.Count >= 32) Flashes.RemoveAt(0);
-        Flashes.Add(new(point, axis, size, element, gold, thunder, Main.GameUpdateCount));
+        ulong tick = Main.GameUpdateCount;
+        int seed = unchecked((int)tick * 31 + (int)point.X * 17 + (int)point.Y);
+        var arc = thunder == ImpactThunder.None ? null : new FranHitArc(point, thunder, seed);
+        Flashes.Add(new(point, axis, size, element, gold, thunder, arc, tick));
     }
     internal static void iHateAI_Aura(Player p, int ticks)
     {
@@ -62,7 +65,8 @@ public sealed class FlightEffects : ModSystem
             Flash fx = Flashes[i];
             ulong age = Main.GameUpdateCount - fx.Tick;
             if (age >= 10) { Flashes.RemoveAt(i); continue; }
-            FranStarVfx.iHateAI_HitLightning(fx.Point, age, fx.Thunder, (int)fx.Tick);
+            FranStarVfx.iHateAI_HitLightning(fx.Arc, age, fx.Thunder);
+            FranCelMesh.iHateAI_Reserve(1024, false);
             FlyingBladeRenderer.iHateAI_Impact(fx.Point, fx.Axis, age, fx.Size, fx.Element, fx.Gold);
         }
         FlyingBladeRenderer.iHateAI_Flush(false);

@@ -62,6 +62,10 @@ internal static class FranCelMesh
     }
 
     // 手持弹幕插队画完，马上把带贴图的 pass 还回去。这个真不能拖。
+    internal static void iHateAI_Reserve(int vertices, bool resume)
+    {
+        if (count + vertices + 1024 > Mesh.Length) iHateAI_Flush(resume);
+    }
     internal static void iHateAI_FlushHeld() => iHateAI_Flush(true, heldBlade: true);
     internal static void iHateAI_Flush(bool resume) => iHateAI_Flush(resume, heldBlade: false);
     private static void iHateAI_Flush(bool resume, bool heldBlade)
